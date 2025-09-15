@@ -1,0 +1,8 @@
+{
+  "_resourceType": "sound",
+  "id": "394b7afd-7e9c-4c39-baa3-1d3e5e93b1ac",
+  "name": "debuff.vgm",
+  "symbol": "sound_debuff_vgm",
+  "filename": "debuff.vgm",
+  "type": "vgm"
+}

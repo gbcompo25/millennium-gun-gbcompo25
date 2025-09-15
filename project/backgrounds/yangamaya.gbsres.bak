@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "8bcc25e8-ae64-48f5-a177-2f10b44d1311",
+  "name": "yangamaya",
+  "symbol": "bg_yangamaya",
+  "width": 180,
+  "height": 90,
+  "imageWidth": 1440,
+  "imageHeight": 720,
+  "filename": "yangamaya.png",
+  "tileColors": "",
+  "autoColor": false
+}

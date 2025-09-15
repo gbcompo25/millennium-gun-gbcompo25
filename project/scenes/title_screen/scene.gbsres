@@ -1,0 +1,415 @@
+{
+  "_resourceType": "scene",
+  "id": "0d6781f6-29c7-4a11-b057-4612ba11fb58",
+  "_index": 0,
+  "name": "Title Screen",
+  "backgroundId": "1bb9ea59-aaec-4192-a536-720e9dc746fb",
+  "tilesetId": "",
+  "width": 200,
+  "height": 18,
+  "type": "PLATFORM",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "00e10+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_title",
+  "x": 64,
+  "y": 40,
+  "script": [
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "15",
+        "value": {
+          "type": "false"
+        },
+        "__collapse": true
+      },
+      "id": "add5aebc-a270-491a-b1ad-75c49c12f6e4"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "24",
+        "value": {
+          "type": "false"
+        },
+        "__collapse": true
+      },
+      "id": "92e6170f-6a57-4713-ba18-7fdb3db3e998"
+    },
+    {
+      "command": "EVENT_ENGINE_FIELD_SET",
+      "args": {
+        "engineFieldKey": "plat_grav",
+        "value": {
+          "type": "number",
+          "value": 896
+        },
+        "__collapse": true
+      },
+      "id": "50b8b51b-445c-42b4-bba6-82e804d8c8d5"
+    },
+    {
+      "command": "EVENT_ENGINE_FIELD_SET",
+      "args": {
+        "engineFieldKey": "plat_dec",
+        "value": {
+          "type": "number",
+          "value": 768
+        },
+        "__collapse": true
+      },
+      "id": "dc3961a5-96a0-4a73-b469-d443fe3c4e9d"
+    },
+    {
+      "command": "EVENT_ENGINE_FIELD_SET",
+      "args": {
+        "engineFieldKey": "plat_max_fall_vel",
+        "value": {
+          "type": "number",
+          "value": 12288
+        },
+        "__collapse": true
+      },
+      "id": "b00f6e81-7c17-4f61-9eb1-c5c8cce33ea0"
+    },
+    {
+      "command": "EVENT_ENGINE_FIELD_SET",
+      "args": {
+        "engineFieldKey": "plat_hold_grav",
+        "value": {
+          "type": "number",
+          "value": 512
+        },
+        "__collapse": true
+      },
+      "id": "a9a1c92c-ded2-42f3-bdfa-320b12d70fb3"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "11",
+        "value": {
+          "type": "number",
+          "value": 5000
+        },
+        "__collapse": true
+      },
+      "id": "d78f5690-a91e-45a1-b80c-a4cbea760324"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "17",
+        "value": {
+          "type": "number",
+          "value": 8
+        },
+        "__collapse": true
+      },
+      "id": "ef1ce794-a9f3-4d8d-9651-2550ea01d82c"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "19",
+        "value": {
+          "type": "false"
+        },
+        "__collapse": true
+      },
+      "id": "6f61c770-1b6a-4e5d-b8b8-11254a8fcc91"
+    },
+    {
+      "command": "EVENT_MUSIC_PLAY",
+      "args": {
+        "musicId": "d0199de2-d41d-4e0d-ae84-2d698018bb7a",
+        "__collapse": true
+      },
+      "id": "4a641120-b8be-4fa8-8f08-3301424c1e85"
+    },
+    {
+      "command": "EVENT_ACTOR_DEACTIVATE",
+      "args": {
+        "actorId": "$self$",
+        "__collapse": true,
+        "__comment": false
+      },
+      "id": "e302d3f8-b016-44a2-aedd-1118e749e044"
+    },
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "start",
+          "select",
+          "a",
+          "b",
+          "left"
+        ],
+        "override": true,
+        "__scriptTabs": "press"
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_IF_INPUT",
+            "args": {
+              "input": [
+                "start"
+              ],
+              "__collapseElse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_ACTOR_DEACTIVATE",
+                  "args": {
+                    "actorId": "949c7049-2221-43b3-bcc1-9e286b3ee885",
+                    "__collapse": true
+                  },
+                  "id": "69012773-f00b-44ec-a24f-63b478c5b8ff"
+                },
+                {
+                  "command": "EVENT_MUSIC_STOP",
+                  "args": {
+                    "__collapse": true
+                  },
+                  "id": "f24915b5-2efe-4ded-8997-f93226e8dfbc"
+                },
+                {
+                  "command": "EVENT_ACTOR_SET_STATE",
+                  "args": {
+                    "actorId": "4c53477a-ceaf-4ff8-a4e8-bfeb0ee401f7",
+                    "spriteStateId": "Menu Jump",
+                    "loopAnim": false,
+                    "__collapse": true
+                  },
+                  "id": "680ef117-5d40-4967-9a3c-8eeef1f9cb84"
+                },
+                {
+                  "command": "EVENT_SOUND_PLAY_EFFECT",
+                  "args": {
+                    "type": "4509db28-3a77-412c-afcb-317f1ec65fe7",
+                    "priority": "high",
+                    "pitch": 4,
+                    "frequency": 200,
+                    "duration": 0.5,
+                    "wait": true,
+                    "effect": 0,
+                    "__collapse": true
+                  },
+                  "id": "f5449054-4eec-47cc-a486-cfd11ca3db08"
+                },
+                {
+                  "command": "EVENT_WAIT",
+                  "args": {
+                    "time": 0.5,
+                    "frames": 20,
+                    "__collapse": false,
+                    "units": "frames"
+                  },
+                  "id": "7b2672d9-7003-4bbb-a30b-96554f008467"
+                },
+                {
+                  "command": "EVENT_ACTOR_SET_STATE",
+                  "args": {
+                    "actorId": "4c53477a-ceaf-4ff8-a4e8-bfeb0ee401f7",
+                    "spriteStateId": "Title Screen",
+                    "loopAnim": true,
+                    "__collapse": true
+                  },
+                  "id": "0febdeaa-a78b-433c-8061-2df9e96c0961"
+                },
+                {
+                  "command": "EVENT_WAIT",
+                  "args": {
+                    "time": 0.5,
+                    "frames": 30,
+                    "__collapse": true
+                  },
+                  "id": "0f35d685-397f-422b-bc4b-e6e8eec0bc0f"
+                },
+                {
+                  "command": "EVENT_SWITCH_SCENE",
+                  "args": {
+                    "sceneId": "8c6db451-1f4c-4dba-991a-3a6b563a8938",
+                    "x": {
+                      "type": "number",
+                      "value": 2
+                    },
+                    "y": {
+                      "type": "number",
+                      "value": 8
+                    },
+                    "direction": "right",
+                    "fadeSpeed": "2"
+                  },
+                  "id": "c26513b5-3c87-4c1b-803c-6e8a873792ff"
+                }
+              ],
+              "false": []
+            },
+            "id": "0d1ab6d9-ba48-46f2-86cd-a52098c48557"
+          },
+          {
+            "command": "EVENT_IF_INPUT",
+            "args": {
+              "input": [
+                "select"
+              ],
+              "__collapseElse": true,
+              "__collapse": true,
+              "__comment": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_SWITCH_SCENE",
+                  "args": {
+                    "sceneId": "6801d689-ae4c-485d-a0a7-1894bdb4d448",
+                    "x": {
+                      "type": "number",
+                      "value": 0
+                    },
+                    "y": {
+                      "type": "number",
+                      "value": 0
+                    },
+                    "direction": "right",
+                    "fadeSpeed": "2"
+                  },
+                  "id": "a2ae9f09-0fb0-4250-bb43-412fcf514358"
+                }
+              ],
+              "false": []
+            },
+            "id": "090b6820-95de-41a1-9a97-9eb0e6b67b5d"
+          },
+          {
+            "command": "EVENT_IF_INPUT",
+            "args": {
+              "input": [
+                "a"
+              ],
+              "__collapseElse": true,
+              "__collapse": false,
+              "__comment": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_SWITCH_SCENE",
+                  "args": {
+                    "sceneId": "09224d63-0d84-4bf9-a5a0-2e73efd4d3e3",
+                    "x": {
+                      "type": "number",
+                      "value": 0
+                    },
+                    "y": {
+                      "type": "number",
+                      "value": 0
+                    },
+                    "direction": "right",
+                    "fadeSpeed": "2"
+                  },
+                  "id": "01e52446-696c-4f12-bcc3-18be69dc7b5b"
+                }
+              ],
+              "false": []
+            },
+            "id": "b4d528bc-b118-49bf-94ff-2aa5bc20b814"
+          },
+          {
+            "command": "EVENT_IF_INPUT",
+            "args": {
+              "input": [
+                "b"
+              ],
+              "__collapseElse": true,
+              "__collapse": false,
+              "__comment": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_SWITCH_SCENE",
+                  "args": {
+                    "sceneId": "69ea6bd5-3ea3-43c1-9c84-ed138cb8d4db",
+                    "x": {
+                      "type": "number",
+                      "value": 0
+                    },
+                    "y": {
+                      "type": "number",
+                      "value": 0
+                    },
+                    "direction": "right",
+                    "fadeSpeed": "2"
+                  },
+                  "id": "86ae41ff-996c-4ab8-a3e1-4ea87c1da5cc"
+                }
+              ],
+              "false": []
+            },
+            "id": "428e4f74-ef20-48b2-a619-a823ce898cf8"
+          },
+          {
+            "command": "EVENT_IF_INPUT",
+            "args": {
+              "input": [
+                "left"
+              ],
+              "__collapseElse": true,
+              "__collapse": false,
+              "__comment": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_SWITCH_SCENE",
+                  "args": {
+                    "sceneId": "3a75400d-5647-4f2f-a3e0-c8671204b1e5",
+                    "x": {
+                      "type": "number",
+                      "value": 9
+                    },
+                    "y": {
+                      "type": "number",
+                      "value": 141
+                    },
+                    "direction": "right",
+                    "fadeSpeed": "2"
+                  },
+                  "id": "5e0c7fd1-4072-4e5c-8171-e2623f4c6241"
+                }
+              ],
+              "false": []
+            },
+            "id": "e25ace23-6eda-40cf-a718-5cd0a48139ea"
+          }
+        ]
+      },
+      "id": "d861b8c2-0d0c-4007-aa3c-0ef5ffc31e8b"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "playerSpriteSheetId": "daf95270-e30d-423b-9ee7-990ae29f57f6",
+  "parallax": [
+    {
+      "height": 6,
+      "speed": 128
+    },
+    {
+      "height": 7,
+      "speed": 1
+    },
+    {
+      "height": 0,
+      "speed": 0
+    }
+  ]
+}

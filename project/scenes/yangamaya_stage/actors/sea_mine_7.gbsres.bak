@@ -1,0 +1,150 @@
+{
+  "_resourceType": "actor",
+  "id": "2352e2f3-023f-4599-a860-ff2d36fc3493",
+  "name": "Sea Mine",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "8738e91a-35c0-41c8-b13f-583a86d95537",
+  "prefabId": "483c0196-28ea-4d6b-b281-9bdda004c87a",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "1",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_34",
+  "script": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "variable",
+          "value": "11"
+        },
+        "__collapseElse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SOUND_PLAY_EFFECT",
+            "args": {
+              "type": "01573c15-85bf-4397-8f74-abf9cf8265c9",
+              "priority": "high",
+              "pitch": 4,
+              "frequency": 200,
+              "duration": 0.5,
+              "wait": true,
+              "effect": 0,
+              "__collapse": true
+            },
+            "id": "72a9d24c-b716-4858-8db9-58ac575153a2"
+          },
+          {
+            "command": "EVENT_CAMERA_SHAKE",
+            "args": {
+              "time": 0.5,
+              "frames": 5,
+              "shakeDirection": "diagonal",
+              "magnitude": {
+                "type": "number",
+                "value": 5
+              },
+              "units": "frames",
+              "__collapse": true
+            },
+            "id": "b72c4002-17c7-4011-9b12-25a1250af592"
+          },
+          {
+            "command": "EVENT_VARIABLE_MATH",
+            "args": {
+              "vectorX": "11",
+              "operation": "sub",
+              "other": "val",
+              "vectorY": "L0",
+              "value": 1000,
+              "minValue": "0",
+              "maxValue": "32767",
+              "clamp": false,
+              "__collapse": true
+            },
+            "id": "09c45f8f-0c26-487e-a557-b0a7f7989b58"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "player",
+              "spriteStateId": "Hurt",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "4a3d9976-a4bc-41f6-b6c0-88d8192e1884"
+          },
+          {
+            "command": "EVENT_SOUND_PLAY_EFFECT",
+            "args": {
+              "type": "6220c139-f945-40bc-8a04-a9a78a8ab258",
+              "priority": "high",
+              "pitch": 4,
+              "frequency": 200,
+              "duration": 0.5,
+              "wait": true,
+              "effect": 0,
+              "__collapse": true
+            },
+            "id": "146530fe-66bf-4264-9379-1bf0902e7021"
+          },
+          {
+            "command": "EVENT_PLAYER_BOUNCE",
+            "args": {
+              "height": "low",
+              "__collapse": true
+            },
+            "id": "00f9c1b1-4ad6-4844-b000-55683c138800"
+          },
+          {
+            "command": "EVENT_WAIT",
+            "args": {
+              "time": 0.5,
+              "frames": 10,
+              "units": "frames",
+              "__collapse": true
+            },
+            "id": "1f5ad573-06a4-4ce7-a8fb-138ca5ca783e"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "player",
+              "spriteStateId": "",
+              "loopAnim": true,
+              "__collapse": true
+            },
+            "id": "1ed7bc00-3d89-41d0-9a28-13f578aabb90"
+          },
+          {
+            "command": "EVENT_WAIT",
+            "args": {
+              "time": 0.5,
+              "frames": 30,
+              "units": "frames",
+              "__collapse": true
+            },
+            "id": "d2b82d86-9ed1-4c2a-b667-2c9fec5607a3"
+          }
+        ],
+        "false": []
+      },
+      "id": "1f58a8b3-b622-47b9-af04-fe70e1b37ea2"
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 47,
+  "y": 62,
+  "_index": 12
+}

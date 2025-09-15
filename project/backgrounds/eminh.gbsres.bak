@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "446f3eeb-86fd-4766-bb61-f1357d5026ee",
+  "name": "eminh",
+  "symbol": "bg_eminh",
+  "width": 80,
+  "height": 180,
+  "imageWidth": 640,
+  "imageHeight": 1440,
+  "filename": "eminh.png",
+  "tileColors": "",
+  "autoColor": false
+}

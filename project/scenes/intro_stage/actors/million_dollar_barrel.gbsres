@@ -1,0 +1,82 @@
+{
+  "_resourceType": "actor",
+  "id": "93dcd328-e353-4f4c-b848-03b9d6660fa1",
+  "name": "Million Dollar Barrel",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "dd5f5c26-8293-4ab9-9b56-eb104c9cee88",
+  "prefabId": "5fa44f3f-19d0-40d1-9a79-7e3af1f73b09",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 1,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "2",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_3",
+  "script": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "variable",
+          "value": "6"
+        },
+        "__collapseElse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "Broken",
+              "loopAnim": false
+            },
+            "id": "37dd6ab0-2fe6-42b8-8a6e-feee58b38f81"
+          },
+          {
+            "command": "EVENT_ACTOR_EMOTE",
+            "args": {
+              "actorId": "$self$",
+              "emoteId": "101bd5d0-c18c-45da-987a-b34e8a3f68c4",
+              "__collapse": true
+            },
+            "id": "838981da-1c20-415d-a2b7-5552e897d17d"
+          },
+          {
+            "command": "EVENT_ACTOR_COLLISIONS_DISABLE",
+            "args": {
+              "actorId": "$self$"
+            },
+            "id": "1dbf25ed-879b-445e-9430-b34f9bf11674"
+          },
+          {
+            "command": "EVENT_SOUND_PLAY_EFFECT",
+            "args": {
+              "type": "6c62ccac-4051-4989-bab6-def8960521d4",
+              "priority": "high",
+              "pitch": 4,
+              "frequency": 200,
+              "duration": 0.5,
+              "wait": true,
+              "effect": 0
+            },
+            "id": "ce61ba89-2c2c-4941-98d8-110985c04096"
+          }
+        ],
+        "false": []
+      },
+      "id": "15536209-a98e-4750-87a2-0d6b5d201582"
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 197,
+  "y": 8,
+  "_index": 9
+}

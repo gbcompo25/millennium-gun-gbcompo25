@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "1bb9ea59-aaec-4192-a536-720e9dc746fb",
+  "name": "title-scroll",
+  "symbol": "bg_title",
+  "width": 200,
+  "height": 18,
+  "imageWidth": 1600,
+  "imageHeight": 144,
+  "filename": "title-scroll.png",
+  "tileColors": "",
+  "autoColor": false
+}

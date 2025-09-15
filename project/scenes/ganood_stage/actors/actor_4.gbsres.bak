@@ -1,0 +1,82 @@
+{
+  "_resourceType": "actor",
+  "id": "61763dd4-afb1-44a9-b236-7d7558fefca6",
+  "name": "",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "dd5f5c26-8293-4ab9-9b56-eb104c9cee88",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 1,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "2",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_17",
+  "script": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "variable",
+          "value": "6"
+        },
+        "__collapseElse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "Broken",
+              "loopAnim": false
+            },
+            "id": "67b004cb-1dc7-447b-9cc0-5a5fad170b72"
+          },
+          {
+            "command": "EVENT_ACTOR_EMOTE",
+            "args": {
+              "actorId": "$self$",
+              "emoteId": "101bd5d0-c18c-45da-987a-b34e8a3f68c4",
+              "__collapse": true
+            },
+            "id": "25c40871-ef1b-4519-a642-eb5cbf0816a2"
+          },
+          {
+            "command": "EVENT_ACTOR_COLLISIONS_DISABLE",
+            "args": {
+              "actorId": "$self$"
+            },
+            "id": "31f77d59-ecb0-4239-8757-47c4ed36d4ff"
+          },
+          {
+            "command": "EVENT_SOUND_PLAY_EFFECT",
+            "args": {
+              "type": "6c62ccac-4051-4989-bab6-def8960521d4",
+              "priority": "high",
+              "pitch": 4,
+              "frequency": 200,
+              "duration": 0.5,
+              "wait": true,
+              "effect": 0
+            },
+            "id": "37996f1e-8b45-4a57-af45-68c14ab8861a"
+          }
+        ],
+        "false": []
+      },
+      "id": "e7830acc-47a3-4f69-8815-a5c6ba156a56"
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 161,
+  "y": 5,
+  "_index": 7
+}

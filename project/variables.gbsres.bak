@@ -1,0 +1,202 @@
+{
+  "_resourceType": "variables",
+  "variables": [
+    {
+      "id": "0",
+      "name": "TempA",
+      "symbol": "var_tempa"
+    },
+    {
+      "id": "1",
+      "name": "TempB",
+      "symbol": "var_tempb"
+    },
+    {
+      "id": "2",
+      "name": "TempC",
+      "symbol": "var_tempc"
+    },
+    {
+      "id": "3",
+      "name": "TempD",
+      "symbol": "var_tempd"
+    },
+    {
+      "id": "4",
+      "name": "ShotAngle",
+      "symbol": "var_shotangle"
+    },
+    {
+      "id": "5",
+      "name": "PlayerDirection",
+      "symbol": "var_playerdirection"
+    },
+    {
+      "id": "6",
+      "name": "RecoilTrajectory",
+      "symbol": "var_recoiltrajectory",
+      "flags": {
+        "flag1": "UP",
+        "flag2": "DOWN",
+        "flag3": "LEFT",
+        "flag4": "RIGHT"
+      }
+    },
+    {
+      "id": "7",
+      "name": "ShotCooldown",
+      "symbol": "var_shotcooldown"
+    },
+    {
+      "id": "8",
+      "name": "ShotPowerPOS",
+      "symbol": "var_shotpowerpos"
+    },
+    {
+      "id": "9",
+      "name": "ShotPowerNEG",
+      "symbol": "var_shotpowerneg"
+    },
+    {
+      "id": "10",
+      "name": "BlastAttack",
+      "symbol": "var_blastattack"
+    },
+    {
+      "id": "11",
+      "name": "Bounty",
+      "symbol": "var_bounty"
+    },
+    {
+      "id": "12",
+      "name": "TitleScroll",
+      "symbol": "var_titlescroll"
+    },
+    {
+      "id": "13",
+      "name": "DoorCheck",
+      "symbol": "var_doorcheck"
+    },
+    {
+      "id": "14",
+      "name": "OuchTime",
+      "symbol": "var_ouchtime"
+    },
+    {
+      "id": "15",
+      "name": "StageTracker",
+      "symbol": "var_stagetracker"
+    },
+    {
+      "id": "16",
+      "name": "IsTheBossDead",
+      "symbol": "var_isthebossdead"
+    },
+    {
+      "id": "17",
+      "name": "BossHealth",
+      "symbol": "var_bosshealth"
+    },
+    {
+      "id": "18",
+      "name": "RNG",
+      "symbol": "var_rng"
+    },
+    {
+      "id": "19",
+      "name": "ScreenChangeCheck",
+      "symbol": "var_screenchangecheck"
+    },
+    {
+      "id": "20",
+      "name": "TempYCoord",
+      "symbol": "var_tempycoord"
+    },
+    {
+      "id": "21",
+      "name": "IsPaused",
+      "symbol": "var_ispaused"
+    },
+    {
+      "id": "22",
+      "name": "TempXCoord",
+      "symbol": "var_tempxcoord"
+    },
+    {
+      "id": "23",
+      "name": "Completion",
+      "symbol": "var_completion",
+      "flags": {
+        "flag1": "Martin Mosco",
+        "flag2": "Sargent Ruzhi",
+        "flag3": "Doctor Shuueth",
+        "flag4": "Cap'n Krabmeat"
+      }
+    },
+    {
+      "id": "24",
+      "name": "WaterCheck",
+      "symbol": "var_watercheck"
+    },
+    {
+      "id": "25",
+      "name": "LastXCoordA",
+      "symbol": "var_lastxcoorda"
+    },
+    {
+      "id": "26",
+      "name": "LastXCoordB",
+      "symbol": "var_lastxcoordb"
+    },
+    {
+      "id": "27",
+      "name": "LastXCoordC",
+      "symbol": "var_lastxcoordc"
+    },
+    {
+      "id": "28",
+      "name": "LastXCoordD",
+      "symbol": "var_lastxcoordd"
+    },
+    {
+      "id": "29",
+      "name": "IsGateUp",
+      "symbol": "var_isgateup"
+    },
+    {
+      "id": "30",
+      "name": "ShieldActive",
+      "symbol": "var_shieldactive"
+    },
+    {
+      "id": "6801d689-ae4c-485d-a0a7-1894bdb4d448__L0",
+      "name": "BossSelection",
+      "symbol": "var_bossselection"
+    },
+    {
+      "id": "fee6b342-c4d1-441f-bd87-6289ca9da8da__L0",
+      "name": "MineMovement",
+      "symbol": "var_minemovement"
+    },
+    {
+      "id": "6b6624c8-32c3-474c-b22f-000732bf990a__L0",
+      "name": "EnemySwap",
+      "symbol": "var_enemyswap"
+    },
+    {
+      "id": "c365b137-4492-47f7-91a9-cf32f77b8239__L0",
+      "name": "EnemySwap",
+      "symbol": "var_enemyswap_0"
+    },
+    {
+      "id": "09224d63-0d84-4bf9-a5a0-2e73efd4d3e3__L0",
+      "name": "BossSelection",
+      "symbol": "var_bossselection_0"
+    },
+    {
+      "id": "954123c6-4610-4eb5-a981-7007d27d38f5__L0",
+      "name": "HasCutsceneEnded",
+      "symbol": "var_hascutsceneended"
+    }
+  ]
+}

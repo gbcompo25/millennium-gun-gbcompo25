@@ -1,0 +1,66 @@
+{
+  "_resourceType": "scene",
+  "id": "ed19f464-a775-4483-a31c-9e888b6b1f73",
+  "_index": 0,
+  "name": "Scene 1",
+  "backgroundId": "ed1b7141-d171-4742-9e56-76a79651be62",
+  "tilesetId": "",
+  "width": 40,
+  "height": 18,
+  "type": "PLATFORM",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "001a+0fe+001a+0fe+001a+0f4+008+0f2+0012+0f4+004+0f4+008+0f2+0012+0f4+004+0f4+008+0f2+0012+0f4+004+0f4+008+0f2+0012+0f4+004+0f4+008+0f2+00e+0f8+0010+0f2+00e+0f8+0010+0f4+00c+0f8+0010+0f4+00c+0f8+0010+0f4+0018+0f8+004+0f4+0018+0f8+004+0f4+0018+0f8+004+0fa2+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_1",
+  "x": 158,
+  "y": 126,
+  "script": [
+    {
+      "command": "EVENT_COMMENT",
+      "args": {
+        "text": "Credit Gumpy Function, Pautomas and KirbyKing\n(for Coyote Time and Velocity X/Y)"
+      },
+      "id": "1cbb7954-c392-4bf0-a64b-ee93ccb9c095"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "7afee85d-3619-4264-8465-772cfa555c24",
+        "__collapse": false
+      },
+      "id": "139bbdfc-24cc-4029-88a7-5a17ecd764e8"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "__presetId": "a959f557-3d91-48cc-b6f6-1a42cc750d59",
+        "text": [
+          "ABCDEFGHIJKLM\nNOPQRSTUVWXYZ",
+          "abcdefghijklm\nnopqrstuvwxyz"
+        ],
+        "__section": "text",
+        "avatarId": "",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": 0,
+        "speedOut": 0,
+        "closeWhen": "key",
+        "closeButton": "any",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30
+      },
+      "id": "2ed0b64e-22f9-4b2e-ab57-894757a2120c"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "playerSpriteSheetId": "749474cd-d5d6-4443-8245-e671254040cf"
+}

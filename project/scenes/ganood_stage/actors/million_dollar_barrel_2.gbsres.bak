@@ -1,0 +1,82 @@
+{
+  "_resourceType": "actor",
+  "id": "13a20637-c1c8-4ca0-89ff-287345ef53bd",
+  "name": "Million Dollar Barrel",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "dd5f5c26-8293-4ab9-9b56-eb104c9cee88",
+  "prefabId": "5fa44f3f-19d0-40d1-9a79-7e3af1f73b09",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 1,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "2",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_50",
+  "script": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "variable",
+          "value": "6"
+        },
+        "__collapseElse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "Broken",
+              "loopAnim": false
+            },
+            "id": "7f3a8d6a-63b7-4951-8d4f-64fd3801bf6d"
+          },
+          {
+            "command": "EVENT_ACTOR_EMOTE",
+            "args": {
+              "actorId": "$self$",
+              "emoteId": "101bd5d0-c18c-45da-987a-b34e8a3f68c4",
+              "__collapse": true
+            },
+            "id": "b1cf737c-9b15-4c7f-a1c8-46e2dd17c5a7"
+          },
+          {
+            "command": "EVENT_ACTOR_COLLISIONS_DISABLE",
+            "args": {
+              "actorId": "$self$"
+            },
+            "id": "1a5f892e-2cbb-4ab0-ba6a-b2b5c85b63fa"
+          },
+          {
+            "command": "EVENT_SOUND_PLAY_EFFECT",
+            "args": {
+              "type": "6c62ccac-4051-4989-bab6-def8960521d4",
+              "priority": "high",
+              "pitch": 4,
+              "frequency": 200,
+              "duration": 0.5,
+              "wait": true,
+              "effect": 0
+            },
+            "id": "8cc92a3b-0f59-486b-8a8d-c7479dc7fc5d"
+          }
+        ],
+        "false": []
+      },
+      "id": "8c8d5ff6-0407-4861-b619-6fef70be96b5"
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 21,
+  "y": 113,
+  "_index": 15
+}

@@ -1,0 +1,96 @@
+{
+  "_resourceType": "actor",
+  "id": "69362ed8-35c0-4b5e-91fe-6520af832aec",
+  "name": "Gate Switch",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "7066c086-5884-4d55-9994-0711261aaf8c",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 255,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "1",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_51",
+  "script": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "not",
+          "value": {
+            "type": "variable",
+            "value": "29"
+          }
+        },
+        "__collapseElse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "29",
+              "value": {
+                "type": "true"
+              },
+              "__collapse": true
+            },
+            "id": "d8c62b0f-d3d1-47f1-be86-bd00e138a978"
+          },
+          {
+            "command": "EVENT_SOUND_PLAY_EFFECT",
+            "args": {
+              "type": "6c62ccac-4051-4989-bab6-def8960521d4",
+              "priority": "high",
+              "pitch": 4,
+              "frequency": 200,
+              "duration": 0.5,
+              "wait": true,
+              "effect": 0,
+              "__collapse": true
+            },
+            "id": "35795f6b-13aa-455e-b0da-0af57e5da6b7"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_FRAME",
+            "args": {
+              "actorId": "$self$",
+              "frame": {
+                "type": "variable",
+                "value": "29"
+              },
+              "__collapse": true
+            },
+            "id": "961daa93-6afc-4a45-abe1-3dfbe359c6b2"
+          }
+        ],
+        "false": []
+      },
+      "id": "1558eb21-5ba9-4e3a-889c-43edcfaf8329"
+    }
+  ],
+  "startScript": [
+    {
+      "command": "EVENT_ACTOR_SET_FRAME",
+      "args": {
+        "actorId": "$self$",
+        "frame": {
+          "type": "variable",
+          "value": "29"
+        }
+      },
+      "id": "9c66998b-57b3-4c67-92c9-97477b01c3bf"
+    }
+  ],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 45,
+  "y": 111,
+  "_index": 16
+}

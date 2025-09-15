@@ -1,0 +1,106 @@
+{
+  "_resourceType": "actor",
+  "id": "1f98d052-a666-4046-8ac7-e5b32a32686f",
+  "name": "Pynzer Gunner C",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "3ceec660-9502-49ef-8e53-977f9e2275b8",
+  "prefabId": "7cf42472-ddb6-4b88-880e-edfa3cd82eec",
+  "direction": "left",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "1",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_39",
+  "script": [],
+  "startScript": [],
+  "updateScript": [
+    {
+      "command": "EVENT_IF_ACTOR_RELATIVE_TO_ACTOR",
+      "args": {
+        "actorId": "player",
+        "operation": "left",
+        "otherActorId": "$self$",
+        "__collapseElse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_SET_DIRECTION",
+            "args": {
+              "actorId": "$self$",
+              "direction": {
+                "type": "direction",
+                "value": "left"
+              },
+              "__collapse": true
+            },
+            "id": "9e2e264a-a097-43be-8f40-1db9031e1c09"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_ACTOR_SET_DIRECTION",
+            "args": {
+              "actorId": "$self$",
+              "direction": {
+                "type": "direction",
+                "value": "right"
+              },
+              "__collapse": true
+            },
+            "id": "d95e5fe0-c1a8-4600-b351-5d9b9dbe9283"
+          }
+        ]
+      },
+      "id": "7fd68e64-c23b-4712-bedb-f694815ce231"
+    },
+    {
+      "command": "EVENT_LAUNCH_PROJECTILE",
+      "args": {
+        "__section": "source",
+        "spriteSheetId": "0ed8e453-baed-474b-9133-860bc70c5c8b",
+        "spriteStateId": "",
+        "actorId": "$self$",
+        "x": 0,
+        "y": 0,
+        "directionType": "actor",
+        "otherActorId": "$self$",
+        "direction": "right",
+        "angle": 0,
+        "angleVariable": "L0",
+        "targetActorId": "$self$",
+        "initialOffset": 0,
+        "speed": 2,
+        "animSpeed": 15,
+        "lifeTime": 1,
+        "loopAnim": true,
+        "destroyOnHit": true,
+        "collisionGroup": "2",
+        "collisionMask": [
+          "player"
+        ],
+        "__collapse": true
+      },
+      "id": "83997f55-db6a-42db-97d9-4b28b5efa59f"
+    },
+    {
+      "command": "EVENT_WAIT",
+      "args": {
+        "time": 0.5,
+        "frames": 30,
+        "__collapse": true
+      },
+      "id": "b623e57a-821d-43eb-8021-f40269fb3068"
+    }
+  ],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 166,
+  "y": 6,
+  "_index": 8
+}

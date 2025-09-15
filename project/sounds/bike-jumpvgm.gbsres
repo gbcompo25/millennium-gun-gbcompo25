@@ -1,0 +1,8 @@
+{
+  "_resourceType": "sound",
+  "id": "44325e6a-5b3a-4e29-927c-77c14ecc134d",
+  "name": "bike-jump.vgm",
+  "symbol": "sound_bike_jump_vgm",
+  "filename": "bike-jump.vgm",
+  "type": "vgm"
+}

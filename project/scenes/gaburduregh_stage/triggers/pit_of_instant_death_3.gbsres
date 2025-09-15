@@ -1,0 +1,76 @@
+{
+  "_resourceType": "trigger",
+  "id": "228fe038-f9f4-4d3d-8f51-5402e17a219b",
+  "name": "Pit of Instant Death",
+  "prefabId": "",
+  "x": 12,
+  "y": 34,
+  "symbol": "trigger_48",
+  "prefabScriptOverrides": {},
+  "width": 110,
+  "height": 2,
+  "script": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "variable",
+          "value": "11"
+        },
+        "__collapseElse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SOUND_PLAY_EFFECT",
+            "args": {
+              "type": "01573c15-85bf-4397-8f74-abf9cf8265c9",
+              "priority": "high",
+              "pitch": 4,
+              "frequency": 200,
+              "duration": 0.5,
+              "wait": true,
+              "effect": 0,
+              "__collapse": true
+            },
+            "id": "c2960128-4d80-45a8-8cd0-36c702fee26a"
+          },
+          {
+            "command": "EVENT_CAMERA_SHAKE",
+            "args": {
+              "time": 0.5,
+              "frames": 5,
+              "shakeDirection": "diagonal",
+              "magnitude": {
+                "type": "number",
+                "value": 5
+              },
+              "units": "frames",
+              "__collapse": true
+            },
+            "id": "9446fa89-e5e5-490f-ab89-7b7ec03e209d"
+          },
+          {
+            "command": "EVENT_VARIABLE_MATH",
+            "args": {
+              "vectorX": "11",
+              "operation": "set",
+              "other": "false",
+              "vectorY": "L0",
+              "value": 500,
+              "minValue": "0",
+              "maxValue": "32767",
+              "clamp": false,
+              "__collapse": true
+            },
+            "id": "e87353ac-4ba3-405b-99d4-2493bdf9ff9f"
+          }
+        ],
+        "false": []
+      },
+      "id": "77152fa7-cadb-49ff-b20f-25e1880ce387"
+    }
+  ],
+  "leaveScript": [],
+  "_index": 2
+}

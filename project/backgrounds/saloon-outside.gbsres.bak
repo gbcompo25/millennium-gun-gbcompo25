@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "cbee5104-0543-4513-8c63-6aaf5853240b",
+  "name": "saloon-outside",
+  "symbol": "bg_saloon_outside",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "filename": "saloon-outside.png",
+  "tileColors": "007d+02a+00a+02a+00a+02a+00a+02!042+02!042+02!042+02!00a+02a+00a+02a+00a+02!042+024+042+02!00a+02!002+024+002+02!0055+",
+  "autoColor": false
+}

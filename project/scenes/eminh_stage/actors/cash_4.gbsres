@@ -1,0 +1,38 @@
+{
+  "_resourceType": "actor",
+  "id": "f5c9f959-fc8b-4794-a53a-aa31ef9319cf",
+  "name": "Cash 4",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "3077b482-4b18-4165-9d87-431acb370fbe",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": true,
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_8",
+  "script": [],
+  "startScript": [
+    {
+      "command": "EVENT_ACTOR_SET_STATE",
+      "args": {
+        "actorId": "$self$",
+        "spriteStateId": "Fake Cash",
+        "loopAnim": false,
+        "__collapse": true
+      },
+      "id": "531ef31c-b9f3-49ee-8d1d-c1d34dd4c704"
+    }
+  ],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 6,
+  "y": 17,
+  "_index": 2
+}

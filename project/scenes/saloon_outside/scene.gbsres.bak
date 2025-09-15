@@ -1,0 +1,75 @@
+{
+  "_resourceType": "scene",
+  "id": "1f336e25-4947-4da1-be8d-b71c4e9db22f",
+  "_index": 1,
+  "name": "Saloon Outside",
+  "backgroundId": "cbee5104-0543-4513-8c63-6aaf5853240b",
+  "tilesetId": "",
+  "width": 60,
+  "height": 18,
+  "type": "PLATFORM",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "00115+016+001a+012+001a+016+0019+01!002+01!004+012+007+01a+0020+01!00!012+00!01!00c+01a+001f+01!00!01!002+01!00!01!00!018+0016+018+00e+01!004+01!002+013+00!01!00!012+00e+016+002+018+001d+012+00!01a+002+016+0019+014+003e+012+005+014+0033+012+002+01!005+012+004+012+004+01!002+01!004+01!00d+0ff0+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_4",
+  "x": 60,
+  "y": 224,
+  "script": [
+    {
+      "command": "EVENT_MUSIC_PLAY",
+      "args": {
+        "musicId": "6342eae9-770c-44ae-a737-edf1960829b2",
+        "__collapse": true
+      },
+      "id": "ef6e5a53-558f-40a9-a48d-8d73f5ea25bb"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "8",
+        "value": {
+          "type": "number",
+          "value": 16000
+        },
+        "__collapse": true
+      },
+      "id": "f6da6b4d-8cd4-4e03-a33d-edc531a9413c"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "9",
+        "value": {
+          "type": "number",
+          "value": -16000
+        },
+        "__collapse": true
+      },
+      "id": "d853ec40-cad0-455e-b418-1430790c7ea2"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "11",
+        "value": {
+          "type": "number",
+          "value": 9999
+        },
+        "__collapse": true
+      },
+      "id": "2338593a-9663-4411-a3ef-106c537a42bb"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "7afee85d-3619-4264-8465-772cfa555c24",
+        "__collapse": true
+      },
+      "id": "c5cf8bbe-1f5d-47b0-8b5e-d58ac21a17d7"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

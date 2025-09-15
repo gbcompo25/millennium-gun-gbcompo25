@@ -1,0 +1,82 @@
+{
+  "_resourceType": "actor",
+  "id": "af508b27-e4a6-46a1-abac-44ec2b518581",
+  "name": "Million Dollar Barrel",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "dd5f5c26-8293-4ab9-9b56-eb104c9cee88",
+  "prefabId": "5fa44f3f-19d0-40d1-9a79-7e3af1f73b09",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 1,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "2",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_49",
+  "script": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "variable",
+          "value": "6"
+        },
+        "__collapseElse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "Broken",
+              "loopAnim": false
+            },
+            "id": "a764aa4f-7fa1-4ed4-9f37-72ca122af538"
+          },
+          {
+            "command": "EVENT_ACTOR_EMOTE",
+            "args": {
+              "actorId": "$self$",
+              "emoteId": "101bd5d0-c18c-45da-987a-b34e8a3f68c4",
+              "__collapse": true
+            },
+            "id": "5a7cec43-d6ac-4bf4-bc24-3c096f79f410"
+          },
+          {
+            "command": "EVENT_ACTOR_COLLISIONS_DISABLE",
+            "args": {
+              "actorId": "$self$"
+            },
+            "id": "ee5eeb6b-00df-40ae-a6a5-579fd5304ea2"
+          },
+          {
+            "command": "EVENT_SOUND_PLAY_EFFECT",
+            "args": {
+              "type": "6c62ccac-4051-4989-bab6-def8960521d4",
+              "priority": "high",
+              "pitch": 4,
+              "frequency": 200,
+              "duration": 0.5,
+              "wait": true,
+              "effect": 0
+            },
+            "id": "c2d3d02c-0f46-4f64-9098-625fe313246a"
+          }
+        ],
+        "false": []
+      },
+      "id": "bd31f8a4-d40c-46ec-8ef2-942d88305be3"
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 64,
+  "y": 140,
+  "_index": 7
+}

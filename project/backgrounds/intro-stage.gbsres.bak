@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "75a689fa-21d1-47e0-95b5-589c5e75ea9f",
+  "name": "intro-stage",
+  "symbol": "bg_intro_stage",
+  "width": 200,
+  "height": 72,
+  "imageWidth": 1600,
+  "imageHeight": 576,
+  "filename": "intro-stage.png",
+  "tileColors": "",
+  "autoColor": false
+}

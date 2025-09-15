@@ -1,0 +1,82 @@
+{
+  "_resourceType": "actor",
+  "id": "11ba2e6c-f0ae-404e-8803-ecf862d0f726",
+  "name": "Million Dollar Barrel",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "dd5f5c26-8293-4ab9-9b56-eb104c9cee88",
+  "prefabId": "5fa44f3f-19d0-40d1-9a79-7e3af1f73b09",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 1,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "2",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_53",
+  "script": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "variable",
+          "value": "6"
+        },
+        "__collapseElse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "Broken",
+              "loopAnim": false
+            },
+            "id": "6fca5da1-fea5-440f-8a72-28c66feef96a"
+          },
+          {
+            "command": "EVENT_ACTOR_EMOTE",
+            "args": {
+              "actorId": "$self$",
+              "emoteId": "101bd5d0-c18c-45da-987a-b34e8a3f68c4",
+              "__collapse": true
+            },
+            "id": "7d2c2308-d969-4f00-8f1b-ed03aeb08537"
+          },
+          {
+            "command": "EVENT_ACTOR_COLLISIONS_DISABLE",
+            "args": {
+              "actorId": "$self$"
+            },
+            "id": "f68e38e5-f4aa-4319-a8ce-510b1dc64231"
+          },
+          {
+            "command": "EVENT_SOUND_PLAY_EFFECT",
+            "args": {
+              "type": "6c62ccac-4051-4989-bab6-def8960521d4",
+              "priority": "high",
+              "pitch": 4,
+              "frequency": 200,
+              "duration": 0.5,
+              "wait": true,
+              "effect": 0
+            },
+            "id": "09c14613-d37f-4b10-b49d-200657bc8712"
+          }
+        ],
+        "false": []
+      },
+      "id": "234e1a2c-9ec4-4a48-9268-5f9d20cae64e"
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 175,
+  "y": 67,
+  "_index": 8
+}

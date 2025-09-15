@@ -1,0 +1,60 @@
+{
+  "_resourceType": "actor",
+  "id": "0251951c-7a86-44d5-9005-104007782ee6",
+  "name": "",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "13593d16-7436-46d1-bbde-6e22eb4c769b",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 1,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "2",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_2",
+  "script": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "variable",
+          "value": "6"
+        },
+        "__collapseElse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "Broken",
+              "loopAnim": false
+            },
+            "id": "2cc3fd53-70b4-4af4-8af6-52af1dd9ea7e"
+          },
+          {
+            "command": "EVENT_ACTOR_COLLISIONS_DISABLE",
+            "args": {
+              "actorId": "$self$"
+            },
+            "id": "a3c6bfa3-33c5-42d6-9d5c-4392fb29b8e3"
+          }
+        ],
+        "false": []
+      },
+      "id": "df20e7ef-1455-41ed-8e44-43b8d1054711"
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 38,
+  "y": 5,
+  "_index": 1
+}

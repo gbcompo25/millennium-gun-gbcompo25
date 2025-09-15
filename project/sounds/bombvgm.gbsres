@@ -1,0 +1,8 @@
+{
+  "_resourceType": "sound",
+  "id": "506e794b-bfa5-4c3a-a512-10dc4ebb9fdb",
+  "name": "bomb.vgm",
+  "symbol": "sound_bomb_vgm",
+  "filename": "bomb.vgm",
+  "type": "vgm"
+}

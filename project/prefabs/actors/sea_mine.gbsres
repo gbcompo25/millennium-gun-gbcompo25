@@ -1,0 +1,80 @@
+{
+  "_resourceType": "actorPrefab",
+  "id": "483c0196-28ea-4d6b-b281-9bdda004c87a",
+  "name": "Sea Mine",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "8738e91a-35c0-41c8-b13f-583a86d95537",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "persistent": false,
+  "collisionGroup": "2",
+  "prefabScriptOverrides": {},
+  "script": [],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [
+    {
+      "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
+      "args": {
+        "actorId": "$self$",
+        "speed": 255,
+        "__collapse": true
+      },
+      "id": "672ed560-7858-4c53-a125-728e34c87a16"
+    },
+    {
+      "command": "EVENT_ACTOR_SET_SPRITE",
+      "args": {
+        "actorId": "$self$",
+        "spriteSheetId": "d06fe369-8728-434d-b816-f40113ac195c",
+        "__collapse": true
+      },
+      "id": "eda4d05a-6949-48d0-b9da-057376d54741"
+    },
+    {
+      "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
+      "args": {
+        "actorId": "$self$",
+        "speed": 15,
+        "__collapse": true
+      },
+      "id": "f946e244-4298-4a33-be07-93d384470588"
+    },
+    {
+      "command": "EVENT_ACTOR_SET_STATE",
+      "args": {
+        "actorId": "$self$",
+        "spriteStateId": "",
+        "loopAnim": false,
+        "__collapse": true
+      },
+      "id": "cdbec1da-744b-4ae0-8b0a-2e88380b446b"
+    },
+    {
+      "command": "EVENT_CAMERA_SHAKE",
+      "args": {
+        "time": 0.5,
+        "frames": 30,
+        "shakeDirection": "diagonal",
+        "magnitude": {
+          "type": "number",
+          "value": 5
+        },
+        "__collapse": true
+      },
+      "id": "224a41ec-ee9f-4f04-ac44-79f4a2b4dfce"
+    },
+    {
+      "command": "EVENT_ACTOR_DEACTIVATE",
+      "args": {
+        "actorId": "$self$",
+        "__collapse": true
+      },
+      "id": "2fafb4dd-3634-46f4-be0d-e30f502149b2"
+    }
+  ],
+  "hit2Script": [],
+  "hit3Script": []
+}

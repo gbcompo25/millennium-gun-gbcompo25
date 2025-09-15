@@ -1,0 +1,8 @@
+{
+  "_resourceType": "sound",
+  "id": "f8025d1a-6bce-4036-8a1b-31d4743ba700",
+  "name": "ouch-boss.vgm",
+  "symbol": "sound_ouch_rexford_vgm",
+  "filename": "ouch-boss.vgm",
+  "type": "vgm"
+}

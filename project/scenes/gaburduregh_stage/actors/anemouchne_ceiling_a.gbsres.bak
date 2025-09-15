@@ -1,0 +1,157 @@
+{
+  "_resourceType": "actor",
+  "id": "e4bf83c6-19fa-4bcc-a7f0-c8e8b45652a8",
+  "name": "AnemOUCHne Ceiling A",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "f417c5a7-f1bf-4b38-8772-239270d0e455",
+  "prefabId": "330f0677-43ee-4090-980e-bab589589f81",
+  "direction": "up",
+  "moveSpeed": 1,
+  "animSpeed": 255,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_90",
+  "script": [],
+  "startScript": [],
+  "updateScript": [
+    {
+      "command": "EVENT_WAIT",
+      "args": {
+        "time": 1,
+        "frames": 45,
+        "__collapse": true,
+        "units": "frames"
+      },
+      "id": "604adfcc-c77c-4f79-b4ea-782db08e178a"
+    },
+    {
+      "command": "EVENT_ACTOR_SET_FRAME",
+      "args": {
+        "actorId": "$self$",
+        "frame": {
+          "type": "true"
+        },
+        "__collapse": true
+      },
+      "id": "667087f7-6f01-4e1f-8a7c-cb7028aec2f9"
+    },
+    {
+      "command": "EVENT_LAUNCH_PROJECTILE",
+      "args": {
+        "__section": "source",
+        "spriteSheetId": "48898b42-8218-41b2-9d41-c27facff87af",
+        "spriteStateId": "",
+        "actorId": "$self$",
+        "x": 0,
+        "y": 0,
+        "directionType": "angle",
+        "otherActorId": "$self$",
+        "direction": "right",
+        "angle": 96,
+        "angleVariable": "L0",
+        "targetActorId": "$self$",
+        "initialOffset": 0,
+        "speed": 2,
+        "animSpeed": 255,
+        "lifeTime": 1,
+        "loopAnim": true,
+        "destroyOnHit": true,
+        "collisionGroup": "2",
+        "collisionMask": [
+          "player"
+        ],
+        "__collapse": true
+      },
+      "id": "7ceffcca-0ba0-4212-a6f7-f32160b4a72e"
+    },
+    {
+      "command": "EVENT_LAUNCH_PROJECTILE",
+      "args": {
+        "__section": "source",
+        "spriteSheetId": "48898b42-8218-41b2-9d41-c27facff87af",
+        "spriteStateId": "",
+        "actorId": "$self$",
+        "x": 0,
+        "y": 0,
+        "directionType": "angle",
+        "otherActorId": "$self$",
+        "direction": "right",
+        "angle": 128,
+        "angleVariable": "L0",
+        "targetActorId": "$self$",
+        "initialOffset": 0,
+        "speed": 2,
+        "animSpeed": 255,
+        "lifeTime": 1,
+        "loopAnim": true,
+        "destroyOnHit": true,
+        "collisionGroup": "2",
+        "collisionMask": [
+          "player"
+        ],
+        "__collapse": true
+      },
+      "id": "ef4752f9-0c3c-44b3-b073-00a2fabae111"
+    },
+    {
+      "command": "EVENT_LAUNCH_PROJECTILE",
+      "args": {
+        "__section": "source",
+        "spriteSheetId": "48898b42-8218-41b2-9d41-c27facff87af",
+        "spriteStateId": "",
+        "actorId": "$self$",
+        "x": 0,
+        "y": 0,
+        "directionType": "angle",
+        "otherActorId": "$self$",
+        "direction": "right",
+        "angle": 160,
+        "angleVariable": "L0",
+        "targetActorId": "$self$",
+        "initialOffset": 0,
+        "speed": 2,
+        "animSpeed": 255,
+        "lifeTime": 1,
+        "loopAnim": true,
+        "destroyOnHit": true,
+        "collisionGroup": "2",
+        "collisionMask": [
+          "player"
+        ],
+        "__collapse": true
+      },
+      "id": "2403d88d-f937-488b-9c20-82429e9118ee"
+    },
+    {
+      "command": "EVENT_WAIT",
+      "args": {
+        "time": 1,
+        "frames": 45,
+        "__collapse": true,
+        "units": "frames"
+      },
+      "id": "d0686e91-dd55-4ba4-8865-e7625dbea43f"
+    },
+    {
+      "command": "EVENT_ACTOR_SET_FRAME",
+      "args": {
+        "actorId": "$self$",
+        "frame": {
+          "type": "false"
+        },
+        "__collapse": true
+      },
+      "id": "e099cebd-65ee-49ec-ae4b-e3793f88741c"
+    }
+  ],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 146,
+  "y": 1,
+  "_index": 13
+}

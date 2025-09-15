@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "c8a0ed69-a1cc-44cc-84d5-59e81edb5a24",
+  "name": "bounty-2",
+  "symbol": "bg_bounty_2",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "filename": "bounty-2.png",
+  "tileColors": "",
+  "autoColor": false
+}

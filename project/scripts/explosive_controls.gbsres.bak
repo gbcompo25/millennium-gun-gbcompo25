@@ -1,0 +1,1088 @@
+{
+  "_resourceType": "script",
+  "id": "7afee85d-3619-4264-8465-772cfa555c24",
+  "name": "Explosive Controls",
+  "description": "What makes you blast around the stages.",
+  "variables": {},
+  "actors": {},
+  "symbol": "script_1",
+  "script": [
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "b",
+          "start",
+          "select"
+        ],
+        "override": true,
+        "__scriptTabs": "press",
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_IF_INPUT",
+            "args": {
+              "input": [
+                "start",
+                "select"
+              ],
+              "__collapseElse": true,
+              "__label": "Pause Code"
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_GBVM_SCRIPT",
+                  "args": {
+                    "script": "VM_SOUND_MASTERVOL 0x99\nVM_LOAD_PALETTE 1, ^/(.PALETTE_BKG | .PALETTE_COMMIT)/\n.DMG_PAL 1, 2, 3, 3",
+                    "__label": "Lower Music to 25%, Darken Colors",
+                    "__collapse": true
+                  },
+                  "id": "04f634aa-8c06-436f-ae4d-0822e2982cea"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "21",
+                    "value": {
+                      "type": "true"
+                    },
+                    "__collapse": true
+                  },
+                  "id": "d50758cf-cbe8-4ab8-b137-f82bb1299ce5"
+                },
+                {
+                  "command": "EVENT_SCRIPT_LOCK",
+                  "args": {
+                    "__collapse": true
+                  },
+                  "id": "acd07f77-7460-480b-8f69-dfce81c8f17d"
+                },
+                {
+                  "command": "EVENT_AWAIT_INPUT",
+                  "args": {
+                    "input": [
+                      "start",
+                      "select"
+                    ],
+                    "__collapse": true
+                  },
+                  "id": "3a9cadbc-bbed-47a8-970e-fc2b7bd2654f"
+                },
+                {
+                  "command": "EVENT_SCRIPT_UNLOCK",
+                  "args": {
+                    "__collapse": true
+                  },
+                  "id": "05d79889-0bed-4fd4-a9ed-1c111913a16a"
+                },
+                {
+                  "command": "EVENT_GBVM_SCRIPT",
+                  "args": {
+                    "script": "VM_SOUND_MASTERVOL 0xFF\nVM_LOAD_PALETTE 1, ^/(.PALETTE_BKG | .PALETTE_COMMIT)/\n.DMG_PAL 0, 1, 2, 3",
+                    "__label": "Restore Music Volume, Lighten Colors",
+                    "__collapse": true
+                  },
+                  "id": "082c85ce-9d47-41cf-b857-b9d6f833cd74"
+                }
+              ],
+              "false": []
+            },
+            "id": "0370ac4b-2488-48fb-8562-b83ddec780af"
+          },
+          {
+            "command": "EVENT_IF_INPUT",
+            "args": {
+              "input": [
+                "b"
+              ],
+              "__collapseElse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_COMMENT",
+                  "args": {
+                    "text": "To restore the pre-launch location.",
+                    "__collapse": true
+                  },
+                  "id": "0dc50f83-3a5d-4a07-83ab-37e6a2e0383c"
+                },
+                {
+                  "command": "EVENT_ACTOR_GET_DIRECTION",
+                  "args": {
+                    "actorId": "$self$",
+                    "direction": "5",
+                    "__collapse": true
+                  },
+                  "id": "9987791f-7693-4998-9df6-7d5d8fc607ab"
+                },
+                {
+                  "command": "EVENT_SOUND_PLAY_EFFECT",
+                  "args": {
+                    "type": "506e794b-bfa5-4c3a-a512-10dc4ebb9fdb",
+                    "priority": "low",
+                    "pitch": 4,
+                    "frequency": 200,
+                    "duration": 0.02,
+                    "wait": false,
+                    "effect": 0,
+                    "__collapse": true
+                  },
+                  "id": "702726b7-e057-4b76-849a-bb73a485b290"
+                },
+                {
+                  "command": "EVENT_COMMENT",
+                  "args": {
+                    "text": "The player's firing direction is interpreted and stored in a single variable, which will dictate the velocity and angle of the recoil.\n\nImportantly to the digital recreation of the laws of physics, simultaneous Up/Down or Left/Right inputs are filtered out.\n\nYes, the flags indicate the opposite direction - don't think too closely."
+                  },
+                  "id": "448937ce-0208-4b01-a9fa-fee747517a66"
+                },
+                {
+                  "command": "EVENT_GROUP",
+                  "args": {
+                    "__label": "Trajectory Calculator"
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_IF_INPUT",
+                        "args": {
+                          "input": [
+                            "up"
+                          ],
+                          "__collapseElse": true,
+                          "__collapse": true,
+                          "__comment": false
+                        },
+                        "children": {
+                          "true": [
+                            {
+                              "command": "EVENT_ADD_FLAGS",
+                              "args": {
+                                "variable": "6",
+                                "flag1": false,
+                                "flag2": true,
+                                "flag3": false,
+                                "flag4": false,
+                                "flag5": false,
+                                "flag6": false,
+                                "flag7": false,
+                                "flag8": false,
+                                "flag9": false,
+                                "flag10": false,
+                                "flag11": false,
+                                "flag12": false,
+                                "flag13": false,
+                                "flag14": false,
+                                "flag15": false,
+                                "flag16": false,
+                                "__collapse": true
+                              },
+                              "id": "9739a196-2d60-4873-b37b-a4c8be566afa"
+                            },
+                            {
+                              "command": "EVENT_CLEAR_FLAGS",
+                              "args": {
+                                "variable": "6",
+                                "flag1": true,
+                                "flag2": false,
+                                "flag3": false,
+                                "flag4": false,
+                                "flag5": false,
+                                "flag6": false,
+                                "flag7": false,
+                                "flag8": false,
+                                "flag9": false,
+                                "flag10": false,
+                                "flag11": false,
+                                "flag12": false,
+                                "flag13": false,
+                                "flag14": false,
+                                "flag15": false,
+                                "flag16": false,
+                                "__collapse": true
+                              },
+                              "id": "fc41798c-e32d-410a-bedf-46e33fc4df70"
+                            },
+                            {
+                              "command": "EVENT_ACTOR_SET_STATE",
+                              "args": {
+                                "actorId": "$self$",
+                                "spriteStateId": "Recoil UP",
+                                "loopAnim": false,
+                                "__collapse": true
+                              },
+                              "id": "ba3a2e6c-4205-4d47-b624-5af5d2d86d10"
+                            }
+                          ],
+                          "false": []
+                        },
+                        "id": "32c4d2ac-de91-4b5b-a372-f876bcf105c3"
+                      },
+                      {
+                        "command": "EVENT_IF_INPUT",
+                        "args": {
+                          "input": [
+                            "down"
+                          ],
+                          "__collapseElse": true,
+                          "__collapse": true,
+                          "__comment": false
+                        },
+                        "children": {
+                          "true": [
+                            {
+                              "command": "EVENT_ADD_FLAGS",
+                              "args": {
+                                "variable": "6",
+                                "flag1": true,
+                                "flag2": false,
+                                "flag3": false,
+                                "flag4": false,
+                                "flag5": false,
+                                "flag6": false,
+                                "flag7": false,
+                                "flag8": false,
+                                "flag9": false,
+                                "flag10": false,
+                                "flag11": false,
+                                "flag12": false,
+                                "flag13": false,
+                                "flag14": false,
+                                "flag15": false,
+                                "flag16": false,
+                                "__collapse": true
+                              },
+                              "id": "ac46179c-8baa-45bb-acca-907fd2aff472"
+                            },
+                            {
+                              "command": "EVENT_CLEAR_FLAGS",
+                              "args": {
+                                "variable": "6",
+                                "flag1": false,
+                                "flag2": true,
+                                "flag3": false,
+                                "flag4": false,
+                                "flag5": false,
+                                "flag6": false,
+                                "flag7": false,
+                                "flag8": false,
+                                "flag9": false,
+                                "flag10": false,
+                                "flag11": false,
+                                "flag12": false,
+                                "flag13": false,
+                                "flag14": false,
+                                "flag15": false,
+                                "flag16": false,
+                                "__collapse": true
+                              },
+                              "id": "1684c5e4-07ec-4775-ae65-ff37e5397dab"
+                            },
+                            {
+                              "command": "EVENT_ACTOR_SET_STATE",
+                              "args": {
+                                "actorId": "$self$",
+                                "spriteStateId": "Recoil DOWN",
+                                "loopAnim": false,
+                                "__collapse": true
+                              },
+                              "id": "d31b5453-a98b-401b-822e-f001335d5a40"
+                            }
+                          ],
+                          "false": []
+                        },
+                        "id": "76605d73-8fa4-48b0-91bd-9b31da332844"
+                      },
+                      {
+                        "command": "EVENT_IF_INPUT",
+                        "args": {
+                          "input": [
+                            "left"
+                          ],
+                          "__collapseElse": true,
+                          "__collapse": true,
+                          "__comment": false
+                        },
+                        "children": {
+                          "true": [
+                            {
+                              "command": "EVENT_ADD_FLAGS",
+                              "args": {
+                                "variable": "6",
+                                "flag1": false,
+                                "flag2": false,
+                                "flag3": false,
+                                "flag4": true,
+                                "flag5": false,
+                                "flag6": false,
+                                "flag7": false,
+                                "flag8": false,
+                                "flag9": false,
+                                "flag10": false,
+                                "flag11": false,
+                                "flag12": false,
+                                "flag13": false,
+                                "flag14": false,
+                                "flag15": false,
+                                "flag16": false,
+                                "__collapse": true
+                              },
+                              "id": "0cab9e1f-b36e-4da1-af51-fa681992131f"
+                            },
+                            {
+                              "command": "EVENT_CLEAR_FLAGS",
+                              "args": {
+                                "variable": "6",
+                                "flag1": false,
+                                "flag2": false,
+                                "flag3": true,
+                                "flag4": false,
+                                "flag5": false,
+                                "flag6": false,
+                                "flag7": false,
+                                "flag8": false,
+                                "flag9": false,
+                                "flag10": false,
+                                "flag11": false,
+                                "flag12": false,
+                                "flag13": false,
+                                "flag14": false,
+                                "flag15": false,
+                                "flag16": false,
+                                "__collapse": true
+                              },
+                              "id": "9a5c2588-708b-4176-9670-e9dc3d78cea9"
+                            },
+                            {
+                              "command": "EVENT_ACTOR_SET_STATE",
+                              "args": {
+                                "actorId": "$self$",
+                                "spriteStateId": "Recoil LEFT",
+                                "loopAnim": false,
+                                "__collapse": true
+                              },
+                              "id": "0afb3769-0aa5-4e83-80a7-c7d53c726b9a"
+                            }
+                          ],
+                          "false": []
+                        },
+                        "id": "da17e31b-0a65-4b41-8172-869ee9c9d5be"
+                      },
+                      {
+                        "command": "EVENT_IF_INPUT",
+                        "args": {
+                          "input": [
+                            "right"
+                          ],
+                          "__collapseElse": true,
+                          "__collapse": true,
+                          "__comment": false
+                        },
+                        "children": {
+                          "true": [
+                            {
+                              "command": "EVENT_ADD_FLAGS",
+                              "args": {
+                                "variable": "6",
+                                "flag1": false,
+                                "flag2": false,
+                                "flag3": true,
+                                "flag4": false,
+                                "flag5": false,
+                                "flag6": false,
+                                "flag7": false,
+                                "flag8": false,
+                                "flag9": false,
+                                "flag10": false,
+                                "flag11": false,
+                                "flag12": false,
+                                "flag13": false,
+                                "flag14": false,
+                                "flag15": false,
+                                "flag16": false,
+                                "__collapse": true
+                              },
+                              "id": "256e5fa7-8a78-4f3b-915a-aefb74d85a87"
+                            },
+                            {
+                              "command": "EVENT_CLEAR_FLAGS",
+                              "args": {
+                                "variable": "6",
+                                "flag1": false,
+                                "flag2": false,
+                                "flag3": false,
+                                "flag4": true,
+                                "flag5": false,
+                                "flag6": false,
+                                "flag7": false,
+                                "flag8": false,
+                                "flag9": false,
+                                "flag10": false,
+                                "flag11": false,
+                                "flag12": false,
+                                "flag13": false,
+                                "flag14": false,
+                                "flag15": false,
+                                "flag16": false,
+                                "__collapse": true
+                              },
+                              "id": "4ef11bd0-04f4-4550-9dc7-fba92e7f5f7f"
+                            },
+                            {
+                              "command": "EVENT_ACTOR_SET_STATE",
+                              "args": {
+                                "actorId": "$self$",
+                                "spriteStateId": "Recoil RIGHT",
+                                "loopAnim": false,
+                                "__collapse": true
+                              },
+                              "id": "ef2de4ae-a9be-4a63-a488-a110ba827ccc"
+                            }
+                          ],
+                          "false": []
+                        },
+                        "id": "fe2612c8-1f25-4b47-8ac8-69773a2f7665"
+                      },
+                      {
+                        "command": "EVENT_COMMENT",
+                        "args": {
+                          "text": "In case the player was still...",
+                          "__collapse": true
+                        },
+                        "id": "3ebd0660-a46e-48fc-b303-e329da4ecfbb"
+                      },
+                      {
+                        "command": "EVENT_IF",
+                        "args": {
+                          "condition": {
+                            "type": "not",
+                            "value": {
+                              "type": "variable",
+                              "value": "6"
+                            }
+                          },
+                          "__collapseElse": true,
+                          "__collapse": true,
+                          "__comment": false
+                        },
+                        "children": {
+                          "true": [
+                            {
+                              "command": "EVENT_IF_ACTOR_DIRECTION",
+                              "args": {
+                                "actorId": "$self$",
+                                "direction": {
+                                  "type": "direction",
+                                  "value": "left"
+                                },
+                                "__collapseElse": true,
+                                "__collapse": false
+                              },
+                              "children": {
+                                "true": [
+                                  {
+                                    "command": "EVENT_ADD_FLAGS",
+                                    "args": {
+                                      "variable": "6",
+                                      "flag1": false,
+                                      "flag2": false,
+                                      "flag3": false,
+                                      "flag4": true,
+                                      "flag5": false,
+                                      "flag6": false,
+                                      "flag7": false,
+                                      "flag8": false,
+                                      "flag9": false,
+                                      "flag10": false,
+                                      "flag11": false,
+                                      "flag12": false,
+                                      "flag13": false,
+                                      "flag14": false,
+                                      "flag15": false,
+                                      "flag16": false,
+                                      "__collapse": true
+                                    },
+                                    "id": "4cb50411-d2f4-49cc-9079-ed53a49b73e9"
+                                  },
+                                  {
+                                    "command": "EVENT_CLEAR_FLAGS",
+                                    "args": {
+                                      "variable": "6",
+                                      "flag1": false,
+                                      "flag2": false,
+                                      "flag3": true,
+                                      "flag4": false,
+                                      "flag5": false,
+                                      "flag6": false,
+                                      "flag7": false,
+                                      "flag8": false,
+                                      "flag9": false,
+                                      "flag10": false,
+                                      "flag11": false,
+                                      "flag12": false,
+                                      "flag13": false,
+                                      "flag14": false,
+                                      "flag15": false,
+                                      "flag16": false,
+                                      "__collapse": true
+                                    },
+                                    "id": "94224471-f901-4741-80b4-49745cf895a4"
+                                  }
+                                ],
+                                "false": []
+                              },
+                              "id": "ad55f0da-03d5-450f-a1cd-bc8765b821cc"
+                            },
+                            {
+                              "command": "EVENT_IF_ACTOR_DIRECTION",
+                              "args": {
+                                "actorId": "$self$",
+                                "direction": {
+                                  "type": "direction",
+                                  "value": "right"
+                                },
+                                "__collapseElse": true,
+                                "__collapse": false
+                              },
+                              "children": {
+                                "true": [
+                                  {
+                                    "command": "EVENT_ADD_FLAGS",
+                                    "args": {
+                                      "variable": "6",
+                                      "flag1": false,
+                                      "flag2": false,
+                                      "flag3": true,
+                                      "flag4": false,
+                                      "flag5": false,
+                                      "flag6": false,
+                                      "flag7": false,
+                                      "flag8": false,
+                                      "flag9": false,
+                                      "flag10": false,
+                                      "flag11": false,
+                                      "flag12": false,
+                                      "flag13": false,
+                                      "flag14": false,
+                                      "flag15": false,
+                                      "flag16": false,
+                                      "__collapse": true
+                                    },
+                                    "id": "62d059b6-d148-4462-99ca-184e68c51d3f"
+                                  },
+                                  {
+                                    "command": "EVENT_CLEAR_FLAGS",
+                                    "args": {
+                                      "variable": "6",
+                                      "flag1": false,
+                                      "flag2": false,
+                                      "flag3": false,
+                                      "flag4": true,
+                                      "flag5": false,
+                                      "flag6": false,
+                                      "flag7": false,
+                                      "flag8": false,
+                                      "flag9": false,
+                                      "flag10": false,
+                                      "flag11": false,
+                                      "flag12": false,
+                                      "flag13": false,
+                                      "flag14": false,
+                                      "flag15": false,
+                                      "flag16": false,
+                                      "__collapse": true
+                                    },
+                                    "id": "b80f41be-2e0b-47ff-b6b0-349cf7384db8"
+                                  }
+                                ],
+                                "false": []
+                              },
+                              "id": "24986a4e-3357-471e-b598-c71d82a18261"
+                            }
+                          ],
+                          "false": []
+                        },
+                        "id": "30191071-5c5b-4ea2-a5cb-d9430b63248b"
+                      }
+                    ]
+                  },
+                  "id": "194ac7a3-fcfc-4daf-85ef-a92b3fafad64"
+                },
+                {
+                  "command": "EVENT_GROUP",
+                  "args": {
+                    "__label": "Blast the Player and Fire"
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_ENGINE_FIELD_SET",
+                        "args": {
+                          "engineFieldKey": "plat_dec",
+                          "value": {
+                            "type": "number",
+                            "value": 512
+                          },
+                          "__collapse": true
+                        },
+                        "id": "ea7cbab2-e3da-4f7c-b88d-37e03214b521"
+                      },
+                      {
+                        "command": "EVENT_SWITCH",
+                        "args": {
+                          "variable": "6",
+                          "choices": 8,
+                          "__collapseCase0": false,
+                          "value0": 1,
+                          "__collapseCase1": false,
+                          "value1": 2,
+                          "__collapseCase2": false,
+                          "value2": 4,
+                          "__collapseCase3": false,
+                          "value3": 5,
+                          "__collapseCase4": false,
+                          "value4": 6,
+                          "__collapseCase5": false,
+                          "value5": 8,
+                          "__collapseCase6": false,
+                          "value6": 9,
+                          "__collapseCase7": false,
+                          "value7": 10,
+                          "__collapseCase8": false,
+                          "value8": 9,
+                          "__collapseCase9": false,
+                          "value9": 10,
+                          "__collapseCase10": false,
+                          "value10": 11,
+                          "__collapseCase11": false,
+                          "value11": 12,
+                          "__collapseCase12": false,
+                          "value12": 13,
+                          "__collapseCase13": false,
+                          "value13": 14,
+                          "__collapseCase14": false,
+                          "value14": 15,
+                          "__collapseCase15": false,
+                          "value15": 16,
+                          "__collapseElse": true,
+                          "__collapse": true,
+                          "__label": "Angle and Velocity Decoder"
+                        },
+                        "children": {
+                          "true0": [
+                            {
+                              "command": "EVENT_SET_VALUE",
+                              "args": {
+                                "variable": "4",
+                                "value": {
+                                  "type": "number",
+                                  "value": 128
+                                },
+                                "__collapse": true
+                              },
+                              "id": "fb24e4de-9601-429f-bcd6-7da469590f4d"
+                            },
+                            {
+                              "command": "EVENT_GBVM_SCRIPT",
+                              "args": {
+                                "script": "VM_SET_CONST_INT16 _pl_vel_y, -16000",
+                                "__label": "Set Player Y Velocity",
+                                "references": []
+                              },
+                              "id": "419cf2ff-259e-467b-a8fc-db56084999f9"
+                            }
+                          ],
+                          "true1": [
+                            {
+                              "command": "EVENT_SET_VALUE",
+                              "args": {
+                                "variable": "4",
+                                "value": {
+                                  "type": "number",
+                                  "value": 0
+                                },
+                                "__collapse": true
+                              },
+                              "id": "309f45c8-10bb-4991-964f-bee9acf5f70e"
+                            },
+                            {
+                              "command": "EVENT_ENGINE_FIELD_SET",
+                              "args": {
+                                "engineFieldKey": "plat_grav",
+                                "value": {
+                                  "type": "number",
+                                  "value": 8192
+                                },
+                                "__collapse": true
+                              },
+                              "id": "c18844f1-5be3-4414-a7a7-7cc0b30ffdf7"
+                            },
+                            {
+                              "command": "EVENT_GBVM_SCRIPT",
+                              "args": {
+                                "script": "VM_SET_CONST_INT16 _pl_vel_y, 16000",
+                                "__label": "Set Player Y Velocity",
+                                "references": [],
+                                "__collapse": false
+                              },
+                              "id": "3b1f75b3-5b36-4a66-a066-edae26be5b99"
+                            }
+                          ],
+                          "true2": [
+                            {
+                              "command": "EVENT_SET_VALUE",
+                              "args": {
+                                "variable": "4",
+                                "value": {
+                                  "type": "number",
+                                  "value": 64
+                                },
+                                "__collapse": true
+                              },
+                              "id": "f407ce3f-570a-475f-a882-339876b5bdc7"
+                            },
+                            {
+                              "command": "EVENT_GBVM_SCRIPT",
+                              "args": {
+                                "script": "VM_SET_CONST_INT16 _pl_vel_x, -16000",
+                                "__label": "Set Player X Velocity",
+                                "references": []
+                              },
+                              "id": "62f598eb-4f55-48f2-bc88-d2ba1619b9b6"
+                            }
+                          ],
+                          "true3": [
+                            {
+                              "command": "EVENT_SET_VALUE",
+                              "args": {
+                                "variable": "4",
+                                "value": {
+                                  "type": "number",
+                                  "value": 96
+                                },
+                                "__collapse": true
+                              },
+                              "id": "34e0263f-fb29-402a-a4a3-483c43396fa6"
+                            },
+                            {
+                              "command": "EVENT_GBVM_SCRIPT",
+                              "args": {
+                                "script": "VM_SET_CONST_INT16 _pl_vel_y, -12000\nVM_SET_CONST_INT16 _pl_vel_x, -12000",
+                                "__label": "Set Player X and Y Velocity",
+                                "references": []
+                              },
+                              "id": "885a2c36-f506-4efe-8456-47041f616f3e"
+                            }
+                          ],
+                          "true4": [
+                            {
+                              "command": "EVENT_SET_VALUE",
+                              "args": {
+                                "variable": "4",
+                                "value": {
+                                  "type": "number",
+                                  "value": 32
+                                },
+                                "__collapse": true
+                              },
+                              "id": "2552b5c3-9ee2-4ac4-b68f-b0dd64454549"
+                            },
+                            {
+                              "command": "EVENT_ENGINE_FIELD_SET",
+                              "args": {
+                                "engineFieldKey": "plat_grav",
+                                "value": {
+                                  "type": "number",
+                                  "value": 8192
+                                },
+                                "__collapse": true
+                              },
+                              "id": "2ad2f6fb-bb15-4980-8a55-b46354898de1"
+                            },
+                            {
+                              "command": "EVENT_GBVM_SCRIPT",
+                              "args": {
+                                "script": "VM_SET_CONST_INT16 _pl_vel_y, 12000\nVM_SET_CONST_INT16 _pl_vel_x, -12000",
+                                "__label": "Set Player X and Y Velocity",
+                                "references": [],
+                                "__collapse": false
+                              },
+                              "id": "788316a7-347d-46b4-95aa-1d472377f248"
+                            }
+                          ],
+                          "true5": [
+                            {
+                              "command": "EVENT_SET_VALUE",
+                              "args": {
+                                "variable": "4",
+                                "value": {
+                                  "type": "number",
+                                  "value": 192
+                                },
+                                "__collapse": true
+                              },
+                              "id": "35c915f0-f7a5-4a10-925f-af79730ed11e"
+                            },
+                            {
+                              "command": "EVENT_GBVM_SCRIPT",
+                              "args": {
+                                "script": "VM_SET_CONST_INT16 _pl_vel_x, 16000",
+                                "__label": "Set Player X Velocity",
+                                "references": []
+                              },
+                              "id": "3ac51018-1055-4fc5-a81b-244af01e43a8"
+                            }
+                          ],
+                          "true6": [
+                            {
+                              "command": "EVENT_SET_VALUE",
+                              "args": {
+                                "variable": "4",
+                                "value": {
+                                  "type": "number",
+                                  "value": 160
+                                },
+                                "__collapse": true
+                              },
+                              "id": "c73e05e7-66d3-4ed5-8adf-8cdb95eb421d"
+                            },
+                            {
+                              "command": "EVENT_GBVM_SCRIPT",
+                              "args": {
+                                "script": "VM_SET_CONST_INT16 _pl_vel_y, -12000\nVM_SET_CONST_INT16 _pl_vel_x, 12000",
+                                "__label": "Set Player X and Y Velocity",
+                                "references": []
+                              },
+                              "id": "c07449cf-92ce-4e8f-a096-b859acf20b4f"
+                            }
+                          ],
+                          "true7": [
+                            {
+                              "command": "EVENT_SET_VALUE",
+                              "args": {
+                                "variable": "4",
+                                "value": {
+                                  "type": "number",
+                                  "value": 224
+                                },
+                                "__collapse": true
+                              },
+                              "id": "3413baf2-9244-4a79-ac7f-3c760e98abf9"
+                            },
+                            {
+                              "command": "EVENT_ENGINE_FIELD_SET",
+                              "args": {
+                                "engineFieldKey": "plat_grav",
+                                "value": {
+                                  "type": "number",
+                                  "value": 8192
+                                },
+                                "__collapse": true
+                              },
+                              "id": "d009f45f-2cd7-4839-a7da-fdf012a93f83"
+                            },
+                            {
+                              "command": "EVENT_GBVM_SCRIPT",
+                              "args": {
+                                "script": "VM_SET_CONST_INT16 _pl_vel_y, 12000\nVM_SET_CONST_INT16 _pl_vel_x, 12000",
+                                "__label": "Set Player X and Y Velocity",
+                                "references": [],
+                                "__collapse": false
+                              },
+                              "id": "52ee411d-30c5-4bbe-99e4-0bc6c38e959d"
+                            }
+                          ],
+                          "true8": [],
+                          "true9": [],
+                          "true10": [],
+                          "true11": [],
+                          "true12": [],
+                          "true13": [],
+                          "true14": [],
+                          "true15": [],
+                          "false": []
+                        },
+                        "id": "8d4f9049-f590-4882-9f2a-46f5ce6f6624"
+                      },
+                      {
+                        "command": "EVENT_LAUNCH_PROJECTILE",
+                        "args": {
+                          "__section": "projectile",
+                          "spriteSheetId": "0ed8e453-baed-474b-9133-860bc70c5c8b",
+                          "spriteStateId": "",
+                          "actorId": "$self$",
+                          "x": 0,
+                          "y": 8,
+                          "directionType": "anglevar",
+                          "otherActorId": "$self$",
+                          "direction": "right",
+                          "angle": 0,
+                          "angleVariable": "4",
+                          "targetActorId": "$self$",
+                          "initialOffset": 0,
+                          "speed": 4,
+                          "animSpeed": 1,
+                          "lifeTime": 1,
+                          "loopAnim": true,
+                          "destroyOnHit": true,
+                          "collisionGroup": "3",
+                          "collisionMask": [
+                            "1",
+                            "2",
+                            "3"
+                          ],
+                          "__collapse": true,
+                          "__comment": false
+                        },
+                        "id": "536d1a04-8f2e-4c37-bcc8-6b17703e4c58"
+                      }
+                    ]
+                  },
+                  "id": "34d72291-93d7-4f1a-ac40-2120507bc4e8"
+                },
+                {
+                  "command": "EVENT_SET_INPUT_SCRIPT",
+                  "args": {
+                    "input": [
+                      "left",
+                      "right",
+                      "up",
+                      "down"
+                    ],
+                    "override": true,
+                    "__scriptTabs": "press",
+                    "__collapse": true,
+                    "__label": "Prevent Mid-Air Player Movement",
+                    "__comment": false
+                  },
+                  "children": {
+                    "true": []
+                  },
+                  "id": "c5180781-acd1-425e-958e-cfd0d86fe83d"
+                },
+                {
+                  "command": "EVENT_WAIT",
+                  "args": {
+                    "time": 0.5,
+                    "frames": 15,
+                    "units": "frames",
+                    "__collapse": true,
+                    "__comment": false
+                  },
+                  "id": "7aaac870-be16-4b0f-b5f0-d928833182a5"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "6",
+                    "value": {
+                      "type": "false"
+                    },
+                    "__collapse": true
+                  },
+                  "id": "3b6aea92-395c-4e8b-9dcb-9ba218c2eae3"
+                },
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "variable",
+                      "value": "24"
+                    },
+                    "__collapseElse": false
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_ENGINE_FIELD_SET",
+                        "args": {
+                          "engineFieldKey": "plat_grav",
+                          "value": {
+                            "type": "number",
+                            "value": 256
+                          },
+                          "__collapse": true
+                        },
+                        "id": "004478e1-1ecf-4637-b2e4-d07eaaaf72d9"
+                      }
+                    ],
+                    "false": [
+                      {
+                        "command": "EVENT_ENGINE_FIELD_SET",
+                        "args": {
+                          "engineFieldKey": "plat_grav",
+                          "value": {
+                            "type": "number",
+                            "value": 896
+                          },
+                          "__collapse": true
+                        },
+                        "id": "2a49f479-828d-4000-8963-67253d7f5a40"
+                      }
+                    ]
+                  },
+                  "id": "9abc8058-7892-40ee-a1e3-dae6e3d4c67c"
+                },
+                {
+                  "command": "EVENT_ENGINE_FIELD_SET",
+                  "args": {
+                    "engineFieldKey": "plat_dec",
+                    "value": {
+                      "type": "number",
+                      "value": 768
+                    },
+                    "__collapse": true
+                  },
+                  "id": "def01464-d986-46ed-ac74-6d6c13dd2483"
+                },
+                {
+                  "command": "EVENT_REMOVE_INPUT_SCRIPT",
+                  "args": {
+                    "input": [
+                      "left",
+                      "right",
+                      "up",
+                      "down"
+                    ],
+                    "__collapse": true,
+                    "__label": "Restore Player Movement"
+                  },
+                  "id": "3bdab255-b9a0-48a2-9399-c0e64e5cedc7"
+                },
+                {
+                  "command": "EVENT_ACTOR_SET_DIRECTION",
+                  "args": {
+                    "actorId": "$self$",
+                    "direction": {
+                      "type": "variable",
+                      "value": "5"
+                    },
+                    "__collapse": true
+                  },
+                  "id": "58db7dd5-1885-49d5-a1b9-08cca65e1973"
+                },
+                {
+                  "command": "EVENT_ACTOR_SET_STATE",
+                  "args": {
+                    "actorId": "$self$",
+                    "spriteStateId": "",
+                    "loopAnim": true,
+                    "__collapse": true
+                  },
+                  "id": "766c4456-cc09-418e-88fa-f6cdfe3756da"
+                }
+              ],
+              "false": []
+            },
+            "id": "24f3937b-3d26-4e05-9c22-826af80f7031"
+          }
+        ]
+      },
+      "id": "973095e4-40f8-4fc3-8764-ae1556a24e0a"
+    }
+  ]
+}

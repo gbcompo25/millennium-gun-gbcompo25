@@ -1,0 +1,188 @@
+{
+  "_resourceType": "trigger",
+  "id": "a7b5d297-cd4c-4d3a-9954-2686a9a99cdb",
+  "name": "",
+  "prefabId": "",
+  "x": 39,
+  "y": 41,
+  "symbol": "trigger_23",
+  "prefabScriptOverrides": {},
+  "width": 2,
+  "height": 8,
+  "script": [
+    {
+      "command": "EVENT_CAMERA_LOCK",
+      "args": {
+        "speed": 0,
+        "axis": [
+          "x"
+        ],
+        "__collapse": true
+      },
+      "id": "70acd396-f505-4da5-b753-91dc08354759"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "variable",
+          "value": "19"
+        },
+        "__collapseElse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "19",
+              "value": {
+                "type": "false"
+              },
+              "__collapse": true
+            },
+            "id": "8021adda-363b-4432-8bb4-103d198366c2"
+          },
+          {
+            "command": "EVENT_CAMERA_MOVE_TO",
+            "args": {
+              "x": {
+                "type": "number",
+                "value": 40
+              },
+              "y": {
+                "type": "number",
+                "value": 36
+              },
+              "speed": 4,
+              "__collapse": true
+            },
+            "id": "eb6c79c9-43fc-46f7-b33e-1a2dce239eea"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_POSITION",
+            "args": {
+              "actorId": "$self$",
+              "x": {
+                "type": "number",
+                "value": 49
+              },
+              "y": {
+                "type": "property",
+                "target": "player",
+                "property": "ypos"
+              },
+              "__collapse": true
+            },
+            "id": "4267b161-1e62-4dca-8e9b-b0df1f63a13d"
+          },
+          {
+            "command": "EVENT_CAMERA_LOCK",
+            "args": {
+              "speed": 0,
+              "axis": [
+                "y"
+              ],
+              "__collapse": true
+            },
+            "id": "75155c0a-7143-4792-8b35-9aa8f7167f26"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_POSITION",
+            "args": {
+              "actorId": "$self$",
+              "x": {
+                "type": "number",
+                "value": 41
+              },
+              "y": {
+                "type": "property",
+                "target": "player",
+                "property": "ypos"
+              },
+              "__collapse": true
+            },
+            "id": "c0d131a6-8f55-44e0-ba6c-fab63ff65b11"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "19",
+              "value": {
+                "type": "true"
+              },
+              "__collapse": true
+            },
+            "id": "43e056c0-b1b0-4e02-8d4a-0698d37eb22a"
+          },
+          {
+            "command": "EVENT_CAMERA_MOVE_TO",
+            "args": {
+              "x": {
+                "type": "number",
+                "value": 20
+              },
+              "y": {
+                "type": "number",
+                "value": 36
+              },
+              "speed": 4,
+              "__collapse": true
+            },
+            "id": "66a51399-6f75-4e4a-82c6-d60bdd2bf28a"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_POSITION",
+            "args": {
+              "actorId": "$self$",
+              "x": {
+                "type": "number",
+                "value": 29
+              },
+              "y": {
+                "type": "property",
+                "target": "player",
+                "property": "ypos"
+              },
+              "__collapse": true
+            },
+            "id": "5d9906d7-6c09-48d3-9d36-27484c061fbf"
+          },
+          {
+            "command": "EVENT_CAMERA_LOCK",
+            "args": {
+              "speed": 0,
+              "axis": [
+                "y"
+              ],
+              "__collapse": true
+            },
+            "id": "a67441ed-bc0b-47e1-8e8b-4bed79725481"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_POSITION",
+            "args": {
+              "actorId": "$self$",
+              "x": {
+                "type": "number",
+                "value": 37
+              },
+              "y": {
+                "type": "property",
+                "target": "player",
+                "property": "ypos"
+              },
+              "__collapse": true
+            },
+            "id": "28db1635-8c8a-4560-97a1-21ca1f28bb8c"
+          }
+        ]
+      },
+      "id": "4a114154-f48f-43b5-9d78-5f24877b999f"
+    }
+  ],
+  "leaveScript": [],
+  "_index": 6
+}

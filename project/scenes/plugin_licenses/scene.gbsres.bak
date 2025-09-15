@@ -1,0 +1,58 @@
+{
+  "_resourceType": "scene",
+  "id": "3e6bcac2-bace-4642-9e2a-35e9a55ae4fb",
+  "_index": 5,
+  "name": "Plugin Licenses",
+  "backgroundId": "2f68e472-83ea-4b8a-a634-6fdb0d17335a",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "LOGO",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_8",
+  "x": 1504,
+  "y": 1144,
+  "script": [
+    {
+      "command": "EVENT_COMMENT",
+      "args": {
+        "text": "These credits are shown first because yes.\nThis is for the plugin that the game uses."
+      },
+      "id": "02a54b4d-7c9c-4f38-9b37-7888d2f9df47"
+    },
+    {
+      "command": "EVENT_WAIT",
+      "args": {
+        "time": 3,
+        "frames": 30,
+        "__collapse": true
+      },
+      "id": "db3d0676-87d4-4a49-bc03-950a9ed52870"
+    },
+    {
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "f767eb2f-1bf4-4429-8380-6520e554db52",
+        "x": {
+          "type": "number",
+          "value": 0
+        },
+        "y": {
+          "type": "number",
+          "value": 0
+        },
+        "direction": "",
+        "fadeSpeed": "2",
+        "__collapse": true
+      },
+      "id": "44e0ec20-3424-4a33-bd57-3c162db806eb"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "autoFadeEventCollapse": true
+}

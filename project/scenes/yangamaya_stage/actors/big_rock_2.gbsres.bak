@@ -1,0 +1,83 @@
+{
+  "_resourceType": "actor",
+  "id": "7e3e002c-9ee5-40ad-ac5f-2d271ba47a44",
+  "name": "Big Rock",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "13593d16-7436-46d1-bbde-6e22eb4c769b",
+  "prefabId": "3f8125cd-5255-4037-85ed-93ed6245ffe4",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 1,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "2",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_33",
+  "script": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "variable",
+          "value": "6"
+        },
+        "__collapseElse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "Broken",
+              "loopAnim": false
+            },
+            "id": "640dd3e7-0ace-4630-a57c-818a6b732733"
+          },
+          {
+            "command": "EVENT_ACTOR_COLLISIONS_DISABLE",
+            "args": {
+              "actorId": "$self$"
+            },
+            "id": "a03b5e7b-7c44-4516-b13a-8257bed8339e"
+          }
+        ],
+        "false": []
+      },
+      "id": "1cd25f61-fabb-4212-a481-3848a2d39ea3"
+    }
+  ],
+  "startScript": [
+    {
+      "command": "EVENT_ACTOR_SET_STATE",
+      "args": {
+        "actorId": "$self$",
+        "spriteStateId": "Big Block",
+        "loopAnim": true,
+        "__collapse": true
+      },
+      "id": "98b8c808-6877-4e25-9952-d164acb37f40"
+    },
+    {
+      "command": "EVENT_ACTOR_SET_COLLISION_BOX",
+      "args": {
+        "actorId": "$self$",
+        "x": -8,
+        "y": 0,
+        "width": 32,
+        "height": 32,
+        "__collapse": true
+      },
+      "id": "c09b25b6-9f7c-47a2-a8a6-0d2c38595bf3"
+    }
+  ],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 93,
+  "y": 40,
+  "_index": 11
+}

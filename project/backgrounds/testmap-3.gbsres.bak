@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "39734b19-a879-420e-8ee2-94e3b7c7819d",
+  "name": "testmap-3",
+  "symbol": "bg_testmap_3",
+  "width": 200,
+  "height": 18,
+  "imageWidth": 1600,
+  "imageHeight": 144,
+  "filename": "testmap-3.png",
+  "tileColors": ""
+}

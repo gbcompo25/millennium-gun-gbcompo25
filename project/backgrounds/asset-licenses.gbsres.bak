@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "db781283-a8d7-46be-8a93-82eddfb309fd",
+  "name": "asset-licenses",
+  "symbol": "bg_asset_licenses",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "filename": "asset-licenses.png",
+  "tileColors": ""
+}

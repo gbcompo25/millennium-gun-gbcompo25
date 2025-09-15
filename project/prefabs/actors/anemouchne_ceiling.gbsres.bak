@@ -1,0 +1,199 @@
+{
+  "_resourceType": "actorPrefab",
+  "id": "330f0677-43ee-4090-980e-bab589589f81",
+  "name": "AnemOUCHne Ceiling",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "f417c5a7-f1bf-4b38-8772-239270d0e455",
+  "moveSpeed": 1,
+  "animSpeed": 255,
+  "paletteId": "",
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "script": [],
+  "startScript": [],
+  "updateScript": [
+    {
+      "command": "EVENT_WAIT",
+      "args": {
+        "time": 1,
+        "frames": 60,
+        "__collapse": true,
+        "units": "frames"
+      },
+      "id": "d67f6520-7b1c-4449-b410-f99166654574",
+      "children": {}
+    },
+    {
+      "command": "EVENT_ACTOR_SET_FRAME",
+      "args": {
+        "actorId": "$self$",
+        "frame": {
+          "type": "true"
+        },
+        "__collapse": true
+      },
+      "id": "6e2d7b2d-506c-4987-9743-bed43d3afb6a",
+      "children": {}
+    },
+    {
+      "command": "EVENT_LAUNCH_PROJECTILE",
+      "args": {
+        "__section": "projectile",
+        "spriteSheetId": "48898b42-8218-41b2-9d41-c27facff87af",
+        "spriteStateId": "",
+        "actorId": "$self$",
+        "x": 0,
+        "y": 0,
+        "directionType": "angle",
+        "otherActorId": "$self$",
+        "direction": "right",
+        "angle": 96,
+        "angleVariable": "L0",
+        "targetActorId": "$self$",
+        "initialOffset": 0,
+        "speed": 4,
+        "animSpeed": 255,
+        "lifeTime": 1,
+        "loopAnim": true,
+        "destroyOnHit": true,
+        "collisionGroup": "2",
+        "collisionMask": [
+          "player"
+        ],
+        "__collapse": true
+      },
+      "id": "c1262bb1-2444-442e-b956-ac1a5eba5f6b",
+      "children": {}
+    },
+    {
+      "command": "EVENT_SOUND_PLAY_EFFECT",
+      "args": {
+        "type": "0a897691-8654-4f96-a626-5c5da76491a5",
+        "priority": "medium",
+        "pitch": 4,
+        "frequency": 200,
+        "duration": 0.5,
+        "wait": true,
+        "effect": 0,
+        "__collapse": true
+      },
+      "id": "517848ac-ca50-41d0-a3b2-6c436811878c"
+    },
+    {
+      "command": "EVENT_LAUNCH_PROJECTILE",
+      "args": {
+        "__section": "projectile",
+        "spriteSheetId": "48898b42-8218-41b2-9d41-c27facff87af",
+        "spriteStateId": "",
+        "actorId": "$self$",
+        "x": 0,
+        "y": 0,
+        "directionType": "angle",
+        "otherActorId": "$self$",
+        "direction": "right",
+        "angle": 128,
+        "angleVariable": "L0",
+        "targetActorId": "$self$",
+        "initialOffset": 0,
+        "speed": 4,
+        "animSpeed": 255,
+        "lifeTime": 1,
+        "loopAnim": true,
+        "destroyOnHit": true,
+        "collisionGroup": "2",
+        "collisionMask": [
+          "player"
+        ],
+        "__collapse": true
+      },
+      "id": "636caa87-40b2-4b66-890c-a8fcb62929c4",
+      "children": {}
+    },
+    {
+      "command": "EVENT_SOUND_PLAY_EFFECT",
+      "args": {
+        "type": "0a897691-8654-4f96-a626-5c5da76491a5",
+        "priority": "medium",
+        "pitch": 4,
+        "frequency": 200,
+        "duration": 0.5,
+        "wait": true,
+        "effect": 0,
+        "__collapse": true
+      },
+      "id": "b552342b-13e5-426f-a2b4-49201cd3266b"
+    },
+    {
+      "command": "EVENT_LAUNCH_PROJECTILE",
+      "args": {
+        "__section": "projectile",
+        "spriteSheetId": "48898b42-8218-41b2-9d41-c27facff87af",
+        "spriteStateId": "",
+        "actorId": "$self$",
+        "x": 0,
+        "y": 0,
+        "directionType": "angle",
+        "otherActorId": "$self$",
+        "direction": "right",
+        "angle": 160,
+        "angleVariable": "L0",
+        "targetActorId": "$self$",
+        "initialOffset": 0,
+        "speed": 4,
+        "animSpeed": 255,
+        "lifeTime": 1,
+        "loopAnim": true,
+        "destroyOnHit": true,
+        "collisionGroup": "2",
+        "collisionMask": [
+          "player"
+        ],
+        "__collapse": true
+      },
+      "id": "c1380028-f7f8-4562-bf44-5dca2df9e233",
+      "children": {}
+    },
+    {
+      "command": "EVENT_SOUND_PLAY_EFFECT",
+      "args": {
+        "type": "0a897691-8654-4f96-a626-5c5da76491a5",
+        "priority": "medium",
+        "pitch": 4,
+        "frequency": 200,
+        "duration": 0.5,
+        "wait": true,
+        "effect": 0,
+        "__collapse": true
+      },
+      "id": "2ba21a14-d412-46d6-a9e1-fcca566c50b0"
+    },
+    {
+      "command": "EVENT_WAIT",
+      "args": {
+        "time": 1,
+        "frames": 60,
+        "__collapse": true,
+        "units": "frames"
+      },
+      "id": "4584bcad-fc1b-49e4-ac5f-b9722654b6d6",
+      "children": {}
+    },
+    {
+      "command": "EVENT_ACTOR_SET_FRAME",
+      "args": {
+        "actorId": "$self$",
+        "frame": {
+          "type": "false"
+        },
+        "__collapse": true
+      },
+      "id": "3bb0505c-4e9b-4750-98fd-a343cb5f4c72",
+      "children": {}
+    }
+  ],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": []
+}

@@ -1,0 +1,119 @@
+{
+  "_resourceType": "settings",
+  "startSceneId": "3e6bcac2-bace-4642-9e2a-35e9a55ae4fb",
+  "startX": 0,
+  "startY": 0,
+  "startMoveSpeed": 1,
+  "startAnimSpeed": 7,
+  "startDirection": "right",
+  "showCollisionExtraTiles": false,
+  "sgbEnabled": false,
+  "customHead": "",
+  "defaultBackgroundPaletteIds": [
+    "default-bg-1",
+    "default-bg-2",
+    "default-bg-3",
+    "default-bg-4",
+    "default-bg-5",
+    "default-bg-6",
+    "dmg",
+    "default-ui"
+  ],
+  "defaultSpritePaletteIds": [
+    "default-sprite",
+    "default-sprite",
+    "default-sprite",
+    "default-sprite",
+    "default-sprite",
+    "default-sprite",
+    "default-sprite",
+    "default-sprite"
+  ],
+  "defaultSpritePaletteId": "default-sprite",
+  "defaultUIPaletteId": "default-ui",
+  "playerPaletteId": "",
+  "defaultFontId": "3543c11f-48ef-4bfc-b362-459a66a7de81",
+  "defaultCharacterEncoding": "",
+  "defaultPlayerSprites": {
+    "TOPDOWN": "daf95270-e30d-423b-9ee7-990ae29f57f6",
+    "PLATFORM": "ec0ff9c2-6dfd-4497-bf90-fb98e6cc06ea",
+    "ADVENTURE": "daf95270-e30d-423b-9ee7-990ae29f57f6",
+    "SHMUP": "daf95270-e30d-423b-9ee7-990ae29f57f6",
+    "POINTNCLICK": "daf95270-e30d-423b-9ee7-990ae29f57f6",
+    "LOGO": "daf95270-e30d-423b-9ee7-990ae29f57f6"
+  },
+  "musicDriver": "huge",
+  "cartType": "mbc5",
+  "batterylessEnabled": false,
+  "customColorsWhite": "E8F8E0",
+  "customColorsLight": "B0F088",
+  "customColorsDark": "509878",
+  "customColorsBlack": "202850",
+  "customControlsUp": [
+    "ArrowUp",
+    "w",
+    "W"
+  ],
+  "customControlsDown": [
+    "ArrowDown",
+    "s",
+    "S"
+  ],
+  "customControlsLeft": [
+    "ArrowLeft",
+    "a",
+    "A"
+  ],
+  "customControlsRight": [
+    "ArrowRight",
+    "d",
+    "D"
+  ],
+  "customControlsA": [
+    "z",
+    "i",
+    "I",
+    " "
+  ],
+  "customControlsB": [
+    "Control",
+    "x",
+    "j",
+    "J"
+  ],
+  "customControlsStart": [
+    "m",
+    "M",
+    "Enter"
+  ],
+  "customControlsSelect": [
+    "n",
+    "N",
+    "Shift"
+  ],
+  "colorMode": "mono",
+  "generateDebugFilesEnabled": false,
+  "compilerPreset": 3000,
+  "scriptEventPresets": {
+    "EVENT_TEXT": {
+      "a959f557-3d91-48cc-b6f6-1a42cc750d59": {
+        "id": "a959f557-3d91-48cc-b6f6-1a42cc750d59",
+        "name": "Standard",
+        "groups": [
+          "behaviour"
+        ],
+        "args": {
+          "speedIn": 0,
+          "speedOut": 0,
+          "closeWhen": "key",
+          "closeButton": "any",
+          "closeDelayTime": 0.5,
+          "closeDelayFrames": 30
+        }
+      }
+    }
+  },
+  "scriptEventDefaultPresets": {
+    "EVENT_TEXT": "a959f557-3d91-48cc-b6f6-1a42cc750d59"
+  }
+}

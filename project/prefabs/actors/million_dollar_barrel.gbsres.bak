@@ -1,0 +1,167 @@
+{
+  "_resourceType": "actorPrefab",
+  "id": "5fa44f3f-19d0-40d1-9a79-7e3af1f73b09",
+  "name": "Million Dollar Barrel",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "dd5f5c26-8293-4ab9-9b56-eb104c9cee88",
+  "moveSpeed": 1,
+  "animSpeed": 1,
+  "paletteId": "",
+  "persistent": false,
+  "collisionGroup": "1",
+  "prefabScriptOverrides": {},
+  "_index": 6,
+  "script": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "variable",
+          "value": "6"
+        },
+        "__collapseElse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "Broken",
+              "loopAnim": false,
+              "__collapse": true
+            },
+            "id": "27d2e7c8-a773-469b-b51f-84588e1fb490",
+            "children": {}
+          },
+          {
+            "command": "EVENT_LAUNCH_PROJECTILE",
+            "args": {
+              "__section": "projectile",
+              "spriteSheetId": "3077b482-4b18-4165-9d87-431acb370fbe",
+              "spriteStateId": "Million Bucks",
+              "actorId": "$self$",
+              "x": 0,
+              "y": 16,
+              "directionType": "direction",
+              "otherActorId": "$self$",
+              "direction": "up",
+              "angle": 0,
+              "angleVariable": "L0",
+              "targetActorId": "$self$",
+              "initialOffset": 0,
+              "speed": 0,
+              "animSpeed": 1,
+              "lifeTime": 1,
+              "loopAnim": false,
+              "destroyOnHit": false,
+              "collisionGroup": "1",
+              "collisionMask": []
+            },
+            "id": "a8599554-0f86-43dc-9dda-7d87c54c7564",
+            "children": {}
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "11",
+              "value": {
+                "type": "min",
+                "valueA": {
+                  "type": "add",
+                  "valueA": {
+                    "type": "variable",
+                    "value": "11"
+                  },
+                  "valueB": {
+                    "type": "number",
+                    "value": 1000
+                  }
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 9999
+                }
+              },
+              "__collapse": true
+            },
+            "id": "2aab33ba-00e9-49a1-8243-07a37d70a22d",
+            "children": {}
+          },
+          {
+            "command": "EVENT_ACTOR_SET_FRAME",
+            "args": {
+              "actorId": "7d9dd64d-3962-4c51-a396-7529c9633250",
+              "frame": {
+                "type": "div",
+                "valueA": {
+                  "type": "variable",
+                  "value": "11"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 100
+                }
+              },
+              "__collapse": true
+            },
+            "id": "f655feff-ab00-4e5b-9071-43908bc7461a",
+            "children": {}
+          },
+          {
+            "command": "EVENT_ACTOR_SET_FRAME",
+            "args": {
+              "actorId": "9b4c25bc-e0b2-449d-95f3-754460090170",
+              "frame": {
+                "type": "mod",
+                "valueA": {
+                  "type": "variable",
+                  "value": "11"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 100
+                }
+              },
+              "__collapse": true
+            },
+            "id": "4d564a0a-9015-40f6-b3d2-8693310449fc",
+            "children": {}
+          },
+          {
+            "command": "EVENT_SOUND_PLAY_EFFECT",
+            "args": {
+              "type": "6c62ccac-4051-4989-bab6-def8960521d4",
+              "priority": "high",
+              "pitch": 4,
+              "frequency": 200,
+              "duration": 0.5,
+              "wait": true,
+              "effect": 0,
+              "__collapse": false
+            },
+            "id": "7fd1ec5f-40a5-4874-a3cf-451a639370cc",
+            "children": {}
+          },
+          {
+            "command": "EVENT_ACTOR_DEACTIVATE",
+            "args": {
+              "actorId": "$self$",
+              "__collapse": true
+            },
+            "id": "0e49efda-ae8c-4f27-a7c7-16c51721c96c",
+            "children": {}
+          }
+        ],
+        "false": []
+      },
+      "id": "9d37fca3-66fb-41cb-8aff-705ee4d31a88"
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": []
+}

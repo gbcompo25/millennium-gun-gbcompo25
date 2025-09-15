@@ -1,0 +1,8 @@
+{
+  "_resourceType": "sound",
+  "id": "01573c15-85bf-4397-8f74-abf9cf8265c9",
+  "name": "punch.vgm",
+  "symbol": "sound_punch_vgm",
+  "filename": "punch.vgm",
+  "type": "vgm"
+}

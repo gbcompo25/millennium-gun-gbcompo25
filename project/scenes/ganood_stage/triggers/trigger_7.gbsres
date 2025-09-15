@@ -1,0 +1,200 @@
+{
+  "_resourceType": "trigger",
+  "id": "1f238125-d98b-4a17-b472-82a4175e22f5",
+  "name": "",
+  "prefabId": "",
+  "x": 0,
+  "y": 89,
+  "symbol": "trigger_70",
+  "prefabScriptOverrides": {},
+  "width": 120,
+  "height": 1,
+  "script": [
+    {
+      "command": "EVENT_CAMERA_LOCK",
+      "args": {
+        "speed": 0,
+        "axis": [
+          "x"
+        ],
+        "__collapse": true
+      },
+      "id": "023968f2-6e1c-48a6-8872-c3363e61e6bb"
+    },
+    {
+      "command": "EVENT_ACTOR_GET_POSITION",
+      "args": {
+        "actorId": "$self$",
+        "vectorX": "L0",
+        "vectorY": "20",
+        "__collapse": true
+      },
+      "id": "8adaceca-cbd5-4672-a31f-e5be93c1b1e4"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "variable",
+          "value": "19"
+        },
+        "__collapseElse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "19",
+              "value": {
+                "type": "false"
+              },
+              "__collapse": true
+            },
+            "id": "3ae72b40-4037-4142-9f73-be6c3ecfafcd"
+          },
+          {
+            "command": "EVENT_CAMERA_MOVE_TO",
+            "args": {
+              "x": {
+                "type": "max",
+                "valueA": {
+                  "type": "sub",
+                  "valueA": {
+                    "type": "property",
+                    "target": "player",
+                    "property": "xpos"
+                  },
+                  "valueB": {
+                    "type": "number",
+                    "value": 9
+                  }
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 0
+                }
+              },
+              "y": {
+                "type": "number",
+                "value": 72
+              },
+              "speed": 4,
+              "__collapse": true
+            },
+            "id": "c8c626f5-7d70-4660-8bff-53e9005dc19d"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_POSITION",
+            "args": {
+              "actorId": "$self$",
+              "x": {
+                "type": "property",
+                "target": "player",
+                "property": "xpos"
+              },
+              "y": {
+                "type": "number",
+                "value": 80
+              },
+              "__collapse": true
+            },
+            "id": "a067c16c-c42f-4be4-8275-47f4a06e6807"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "19",
+              "value": {
+                "type": "true"
+              },
+              "__collapse": true
+            },
+            "id": "c6ef7adc-7b62-4050-abb7-306591ef9702"
+          },
+          {
+            "command": "EVENT_CAMERA_MOVE_TO",
+            "args": {
+              "x": {
+                "type": "max",
+                "valueA": {
+                  "type": "sub",
+                  "valueA": {
+                    "type": "property",
+                    "target": "player",
+                    "property": "xpos"
+                  },
+                  "valueB": {
+                    "type": "number",
+                    "value": 9
+                  }
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 0
+                }
+              },
+              "y": {
+                "type": "number",
+                "value": 90
+              },
+              "speed": 4,
+              "__collapse": true
+            },
+            "id": "b30cdc5a-d088-4aff-bf6e-78b8d1942ea3"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_POSITION",
+            "args": {
+              "actorId": "$self$",
+              "x": {
+                "type": "property",
+                "target": "player",
+                "property": "xpos"
+              },
+              "y": {
+                "type": "number",
+                "value": 98
+              },
+              "__collapse": true
+            },
+            "id": "050b2149-b1d3-4063-8017-d87a826deb49"
+          }
+        ]
+      },
+      "id": "40c3ff60-fdce-4f64-adfa-c1c2d3863bb6"
+    },
+    {
+      "command": "EVENT_CAMERA_LOCK",
+      "args": {
+        "speed": 0,
+        "axis": [
+          "x"
+        ],
+        "__collapse": true
+      },
+      "id": "b0ae6a46-7c76-44dd-b871-16f642dd9f0c"
+    },
+    {
+      "command": "EVENT_ACTOR_SET_POSITION",
+      "args": {
+        "actorId": "$self$",
+        "x": {
+          "type": "property",
+          "target": "player",
+          "property": "xpos"
+        },
+        "y": {
+          "type": "variable",
+          "value": "20"
+        },
+        "__collapse": true
+      },
+      "id": "cb942977-e667-4a1d-951d-af546a3e445b"
+    }
+  ],
+  "leaveScript": [],
+  "_index": 23
+}

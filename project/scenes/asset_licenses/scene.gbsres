@@ -1,0 +1,57 @@
+{
+  "_resourceType": "scene",
+  "id": "f767eb2f-1bf4-4429-8380-6520e554db52",
+  "_index": 4,
+  "name": "Asset Licenses",
+  "backgroundId": "db781283-a8d7-46be-8a93-82eddfb309fd",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "LOGO",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_7",
+  "x": 1504,
+  "y": 1312,
+  "script": [
+    {
+      "command": "EVENT_COMMENT",
+      "args": {
+        "text": "These credits are for the game itself and its assets.\nI don't like copyright very much."
+      },
+      "id": "4b6cfcfb-6134-4f18-97fc-e9fa95da99fe"
+    },
+    {
+      "command": "EVENT_WAIT",
+      "args": {
+        "time": 3,
+        "frames": 30,
+        "__collapse": true
+      },
+      "id": "a7408e59-5e8b-4d67-954f-b1a605e9f4e0"
+    },
+    {
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "0d6781f6-29c7-4a11-b057-4612ba11fb58",
+        "x": {
+          "type": "number",
+          "value": 0
+        },
+        "y": {
+          "type": "number",
+          "value": 0
+        },
+        "direction": "",
+        "fadeSpeed": "2",
+        "__collapse": true
+      },
+      "id": "c93d0ea8-cdba-4e62-b883-e2393c02f80d"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

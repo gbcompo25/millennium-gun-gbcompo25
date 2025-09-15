@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "b2817202-9ca8-4d2d-b273-dc764f00c642",
+  "name": "end-scroll",
+  "symbol": "bg_end_scroll",
+  "width": 200,
+  "height": 18,
+  "imageWidth": 1600,
+  "imageHeight": 144,
+  "filename": "end-scroll.png",
+  "tileColors": "",
+  "autoColor": false
+}

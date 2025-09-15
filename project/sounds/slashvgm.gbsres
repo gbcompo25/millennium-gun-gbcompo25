@@ -1,0 +1,8 @@
+{
+  "_resourceType": "sound",
+  "id": "7c7d3d23-c675-4913-a665-f710019cef0d",
+  "name": "slash.vgm",
+  "symbol": "sound_slash_vgm",
+  "filename": "slash.vgm",
+  "type": "vgm"
+}

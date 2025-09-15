@@ -1,0 +1,88 @@
+{
+  "_resourceType": "trigger",
+  "id": "8457b8bd-537d-4273-828b-b2e2d95f8da8",
+  "name": "Warp",
+  "prefabId": "",
+  "x": 49,
+  "y": 29,
+  "symbol": "trigger_4",
+  "prefabScriptOverrides": {},
+  "width": 2,
+  "height": 2,
+  "script": [
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "down"
+        ],
+        "override": false,
+        "__scriptTabs": "press",
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_IF_INPUT",
+            "args": {
+              "input": [
+                "down"
+              ],
+              "__collapseElse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "15",
+                    "value": {
+                      "type": "number",
+                      "value": 0
+                    },
+                    "__collapse": true
+                  },
+                  "id": "2b63005f-2ec6-4d80-bf5b-a89636be6ec4"
+                },
+                {
+                  "command": "EVENT_SWITCH_SCENE",
+                  "args": {
+                    "sceneId": "8c6db451-1f4c-4dba-991a-3a6b563a8938",
+                    "x": {
+                      "type": "number",
+                      "value": 189
+                    },
+                    "y": {
+                      "type": "number",
+                      "value": 8
+                    },
+                    "direction": "right",
+                    "fadeSpeed": "2",
+                    "__collapse": true
+                  },
+                  "id": "c6da1dd8-4ef0-4594-858e-57b9d0d44791"
+                }
+              ],
+              "false": []
+            },
+            "id": "24e02d18-b133-4948-bb3d-7391db6cde69"
+          }
+        ]
+      },
+      "id": "fbf7b529-d6c3-45cb-bda0-65d501d9384e"
+    }
+  ],
+  "leaveScript": [
+    {
+      "command": "EVENT_REMOVE_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "down"
+        ],
+        "__collapse": false
+      },
+      "id": "88804e99-16f4-4b92-9a17-4a43046553cb"
+    }
+  ],
+  "_index": 1
+}

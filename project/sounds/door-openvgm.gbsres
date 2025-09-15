@@ -1,0 +1,8 @@
+{
+  "_resourceType": "sound",
+  "id": "901abbd7-d2b0-44a3-863a-200f7750e251",
+  "name": "door-open.vgm",
+  "symbol": "sound_door_open_vgm",
+  "filename": "door-open.vgm",
+  "type": "vgm"
+}

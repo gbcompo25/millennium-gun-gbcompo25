@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "6ddd0098-94f5-4751-857d-2f88d4d761ac",
+  "name": "bang-wanted-poster",
+  "symbol": "bg_bang_wanted_poster",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "filename": "bang-wanted-poster.png",
+  "tileColors": "",
+  "autoColor": false
+}

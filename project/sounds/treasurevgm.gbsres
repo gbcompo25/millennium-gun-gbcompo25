@@ -1,0 +1,8 @@
+{
+  "_resourceType": "sound",
+  "id": "4e67f804-8423-443f-be94-234b4cf1c173",
+  "name": "treasure.vgm",
+  "symbol": "sound_treasure_vgm",
+  "filename": "treasure.vgm",
+  "type": "vgm"
+}

@@ -1,0 +1,8 @@
+{
+  "_resourceType": "sound",
+  "id": "0a897691-8654-4f96-a626-5c5da76491a5",
+  "name": "raygun.vgm",
+  "symbol": "sound_raygun_vgm",
+  "filename": "raygun.vgm",
+  "type": "vgm"
+}

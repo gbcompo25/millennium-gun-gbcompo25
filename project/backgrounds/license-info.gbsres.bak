@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "281c28c1-f4ab-42aa-92c5-c0c03d19f1f1",
+  "name": "license-info",
+  "symbol": "bg_license_info",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "filename": "license-info.png",
+  "tileColors": ""
+}

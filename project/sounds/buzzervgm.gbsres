@@ -1,0 +1,8 @@
+{
+  "_resourceType": "sound",
+  "id": "bcca3171-0373-4f78-971a-fd18b829860a",
+  "name": "buzzer.vgm",
+  "symbol": "sound_buzzer_vgm",
+  "filename": "buzzer.vgm",
+  "type": "vgm"
+}

@@ -1,0 +1,52 @@
+{
+  "_resourceType": "trigger",
+  "id": "2b5fbe98-3fd7-4cc3-8e6d-4efc4157594f",
+  "name": "",
+  "prefabId": "",
+  "x": 59,
+  "y": 0,
+  "symbol": "trigger_0",
+  "prefabScriptOverrides": {},
+  "width": 1,
+  "height": 18,
+  "script": [
+    {
+      "command": "EVENT_GROUP",
+      "args": {
+        "__label": "RPG Battle Transition"
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_GBVM_SCRIPT",
+            "args": {
+              "script": "; First Cycle\nVM_LOAD_PALETTE 1, ^/(.PALETTE_BKG | .PALETTE_COMMIT)/\n.DMG_PAL 0, 1, 2, 3\n\nVM_PUSH_CONST 10\nVM_INVOKE b_wait_frames, _wait_frames, 1, .ARG0\n\nVM_LOAD_PALETTE 1, ^/(.PALETTE_BKG | .PALETTE_COMMIT)/\n.DMG_PAL 1, 2, 3, 2\n\nVM_PUSH_CONST 10\nVM_INVOKE b_wait_frames, _wait_frames, 1, .ARG0\n\nVM_LOAD_PALETTE 1, ^/(.PALETTE_BKG | .PALETTE_COMMIT)/\n.DMG_PAL 2, 3, 2, 1\n\nVM_PUSH_CONST 10\nVM_INVOKE b_wait_frames, _wait_frames, 1, .ARG0\n\nVM_LOAD_PALETTE 1, ^/(.PALETTE_BKG | .PALETTE_COMMIT)/\n.DMG_PAL 3, 2, 1, 2\n\nVM_PUSH_CONST 10\nVM_INVOKE b_wait_frames, _wait_frames, 1, .ARG0\n\nVM_LOAD_PALETTE 1, ^/(.PALETTE_BKG | .PALETTE_COMMIT)/\n.DMG_PAL 2, 1, 2, 3\n\nVM_PUSH_CONST 10\nVM_INVOKE b_wait_frames, _wait_frames, 1, .ARG0\n\nVM_LOAD_PALETTE 1, ^/(.PALETTE_BKG | .PALETTE_COMMIT)/\n.DMG_PAL 1, 2, 3, 3\n\nVM_PUSH_CONST 10\nVM_INVOKE b_wait_frames, _wait_frames, 1, .ARG0\n\nVM_LOAD_PALETTE 1, ^/(.PALETTE_BKG | .PALETTE_COMMIT)/\n.DMG_PAL 2, 3, 3, 2\n\nVM_PUSH_CONST 10\nVM_INVOKE b_wait_frames, _wait_frames, 1, .ARG0\n\nVM_LOAD_PALETTE 1, ^/(.PALETTE_BKG | .PALETTE_COMMIT)/\n.DMG_PAL 3, 3, 2, 2\n\nVM_PUSH_CONST 10\nVM_INVOKE b_wait_frames, _wait_frames, 1, .ARG0\n\nVM_LOAD_PALETTE 1, ^/(.PALETTE_BKG | .PALETTE_COMMIT)/\n.DMG_PAL 3, 2, 2, 3\n\nVM_PUSH_CONST 10\nVM_INVOKE b_wait_frames, _wait_frames, 1, .ARG0\n\nVM_LOAD_PALETTE 1, ^/(.PALETTE_BKG | .PALETTE_COMMIT)/\n.DMG_PAL 2, 2, 3, 3\n\nVM_PUSH_CONST 10\nVM_INVOKE b_wait_frames, _wait_frames, 1, .ARG0\n\nVM_LOAD_PALETTE 1, ^/(.PALETTE_BKG | .PALETTE_COMMIT)/\n.DMG_PAL 2, 3, 3, 3\n\nVM_PUSH_CONST 10\nVM_INVOKE b_wait_frames, _wait_frames, 1, .ARG0\n\nVM_LOAD_PALETTE 1, ^/(.PALETTE_BKG | .PALETTE_COMMIT)/\n.DMG_PAL 3, 3, 3, 3\n\nVM_PUSH_CONST 10\nVM_INVOKE b_wait_frames, _wait_frames, 1, .ARG0\n",
+              "__collapse": false
+            },
+            "id": "a60745ba-9914-48a7-8db4-38fbce7ea177"
+          }
+        ]
+      },
+      "id": "9226e66d-0274-4efb-9b78-007163a6350f"
+    },
+    {
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "8c6db451-1f4c-4dba-991a-3a6b563a8938",
+        "x": {
+          "type": "number",
+          "value": 2
+        },
+        "y": {
+          "type": "number",
+          "value": 8
+        },
+        "direction": "right",
+        "fadeSpeed": "2"
+      },
+      "id": "7fa30a2b-426d-4ae2-bf54-1029cca69f07"
+    }
+  ],
+  "leaveScript": [],
+  "_index": 0
+}

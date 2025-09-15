@@ -1,0 +1,9 @@
+{
+  "_resourceType": "emote",
+  "id": "101bd5d0-c18c-45da-987a-b34e8a3f68c4",
+  "name": "cash-bonus",
+  "symbol": "emote_cash_bonus",
+  "width": 16,
+  "height": 16,
+  "filename": "cash-bonus.png"
+}

@@ -1,0 +1,8 @@
+{
+  "_resourceType": "sound",
+  "id": "6220c139-f945-40bc-8a04-a9a78a8ab258",
+  "name": "ouch.vgm",
+  "symbol": "sound_ouch_maroon_vgm",
+  "filename": "ouch.vgm",
+  "type": "vgm"
+}

@@ -1,0 +1,174 @@
+{
+  "_resourceType": "scene",
+  "id": "09224d63-0d84-4bf9-a5a0-2e73efd4d3e3",
+  "_index": 12,
+  "name": "Final Selection",
+  "backgroundId": "c8a0ed69-a1cc-44cc-84d5-59e81edb5a24",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "LOGO",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_13",
+  "x": 1504,
+  "y": 1144,
+  "script": [
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "24",
+        "value": {
+          "type": "false"
+        },
+        "__collapse": true
+      },
+      "id": "3ca36014-af90-48de-88fd-cd786c2120cb"
+    },
+    {
+      "command": "EVENT_ENGINE_FIELD_SET",
+      "args": {
+        "engineFieldKey": "plat_grav",
+        "value": {
+          "type": "number",
+          "value": 896
+        },
+        "__collapse": true
+      },
+      "id": "3b583694-2ac1-46ef-83a1-c4e67e76f473"
+    },
+    {
+      "command": "EVENT_ENGINE_FIELD_SET",
+      "args": {
+        "engineFieldKey": "plat_dec",
+        "value": {
+          "type": "number",
+          "value": 768
+        },
+        "__collapse": true
+      },
+      "id": "06871b6f-1f06-48fe-8dad-a5644d7a3f90"
+    },
+    {
+      "command": "EVENT_ENGINE_FIELD_SET",
+      "args": {
+        "engineFieldKey": "plat_max_fall_vel",
+        "value": {
+          "type": "number",
+          "value": 12288
+        },
+        "__collapse": true
+      },
+      "id": "569b334a-c937-41bc-bd02-842d7ff26cd6"
+    },
+    {
+      "command": "EVENT_ENGINE_FIELD_SET",
+      "args": {
+        "engineFieldKey": "plat_hold_grav",
+        "value": {
+          "type": "number",
+          "value": 512
+        },
+        "__collapse": true
+      },
+      "id": "72d8731e-cd1a-4462-8212-b10c3106c742"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "11",
+        "value": {
+          "type": "number",
+          "value": 5000
+        },
+        "__collapse": true
+      },
+      "id": "76a1fae2-3808-4d81-9da3-6cc3ce59667b"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "17",
+        "value": {
+          "type": "number",
+          "value": 8
+        },
+        "__collapse": true
+      },
+      "id": "3cece352-56dc-4cd6-b9a0-5e05c8628506"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "29",
+        "value": {
+          "type": "false"
+        },
+        "__collapse": true
+      },
+      "id": "ddfd47de-e7ba-4f58-8c7e-55d14b5df676"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "19",
+        "value": {
+          "type": "false"
+        },
+        "__collapse": true
+      },
+      "id": "a0fe32a1-4037-40ae-94b2-0e4770983d70"
+    },
+    {
+      "command": "EVENT_MUSIC_PLAY",
+      "args": {
+        "musicId": "7f09d3b6-54e6-4536-9b14-b375cd3ede92",
+        "__collapse": true
+      },
+      "id": "9a1feacf-5fd7-4570-8751-27b4a89cbc4c"
+    },
+    {
+      "command": "EVENT_ACTOR_DEACTIVATE",
+      "args": {
+        "actorId": "$self$",
+        "__collapse": true
+      },
+      "id": "2acea0e7-9e41-4559-88fe-c9f1c4d1f71e"
+    },
+    {
+      "command": "EVENT_SET_MUSIC_ROUTINE",
+      "args": {
+        "routine": 0,
+        "__scriptTabs": "trigger"
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "617c7d9c-ede3-4942-badb-b91eb600feb4",
+              "x": {
+                "type": "number",
+                "value": 9
+              },
+              "y": {
+                "type": "number",
+                "value": 121
+              },
+              "direction": "right",
+              "fadeSpeed": "2"
+            },
+            "id": "f83d6dd8-7bed-4ff6-a55e-dc0bb199e081"
+          }
+        ]
+      },
+      "id": "60c94de8-1a86-4d9d-b425-81fa27453334"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "autoFadeEventCollapse": true
+}

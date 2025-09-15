@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "38074626-346c-4ddb-a349-1dae9088d370",
+  "name": "mgun-title",
+  "symbol": "bg_mgun_title",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "filename": "mgun-title.png",
+  "tileColors": ""
+}

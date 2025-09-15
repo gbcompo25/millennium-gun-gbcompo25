@@ -1,0 +1,8 @@
+{
+  "_resourceType": "sound",
+  "id": "ed8cd96a-3a91-407d-898c-5856e94e4aeb",
+  "name": "select-cursor.vgm",
+  "symbol": "sound_select_cursor_vgm",
+  "filename": "select-cursor.vgm",
+  "type": "vgm"
+}

@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "311eae76-eb53-4f8f-a17a-1906b68d0a7a",
+  "name": "flightbun-logo-monochrome",
+  "symbol": "bg_flightbun_logo_monochrom",
+  "width": 80,
+  "height": 18,
+  "imageWidth": 640,
+  "imageHeight": 144,
+  "filename": "flightbun-logo-monochrome.png",
+  "tileColors": ""
+}

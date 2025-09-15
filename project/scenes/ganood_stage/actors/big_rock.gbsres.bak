@@ -1,0 +1,72 @@
+{
+  "_resourceType": "actor",
+  "id": "51adb8a3-78dd-4a39-88b1-518b409c64d3",
+  "name": "Big Rock",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "13593d16-7436-46d1-bbde-6e22eb4c769b",
+  "prefabId": "3f8125cd-5255-4037-85ed-93ed6245ffe4",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 1,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "2",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_50",
+  "script": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "variable",
+          "value": "6"
+        },
+        "__collapseElse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "Broken",
+              "loopAnim": false,
+              "__collapse": true
+            },
+            "id": "f1f9b67d-fa6c-4376-8d64-a2ef42d32715"
+          },
+          {
+            "command": "EVENT_WAIT",
+            "args": {
+              "time": 0.5,
+              "frames": 10,
+              "units": "frames",
+              "__collapse": true
+            },
+            "id": "5152856f-801a-4ce3-a1cd-507219e328f9"
+          },
+          {
+            "command": "EVENT_ACTOR_DEACTIVATE",
+            "args": {
+              "actorId": "$self$",
+              "__collapse": true
+            },
+            "id": "3af4b111-c2e9-4f42-be3a-ff10ac9f4f94"
+          }
+        ],
+        "false": []
+      },
+      "id": "94c39dbd-6ecb-43da-b799-5443d5c63c2b"
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 73,
+  "y": 14,
+  "_index": 3
+}

@@ -1,0 +1,150 @@
+{
+  "_resourceType": "sprite",
+  "id": "d06fe369-8728-434d-b816-f40113ac195c",
+  "name": "explosion",
+  "symbol": "sprite_explosion",
+  "numFrames": 1,
+  "filename": "explosion.png",
+  "checksum": "b06e50893bf63d37b8d26a29d63d4ecd3f5f97f6",
+  "width": 16,
+  "height": 16,
+  "states": [
+    {
+      "id": "2e65c15f-ca5c-41cc-afa0-8b4b270a7ed5",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "4169efef-d035-4d36-84b0-2df39f79aac6",
+          "frames": [
+            {
+              "id": "ff800338-86ae-4057-b61d-1d5459415dde",
+              "tiles": [
+                {
+                  "id": "6afcef86-05e3-4308-b3eb-c7e9a504a9d0",
+                  "x": 4,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            },
+            {
+              "id": "3584be70-5dcf-456b-a328-36a5e73c7eb8",
+              "tiles": [
+                {
+                  "id": "9c030d32-efc6-4000-925c-c31b51860c8c",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "palette": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "objPalette": "OBP0",
+                  "paletteIndex": 0,
+                  "priority": false
+                },
+                {
+                  "id": "bdffb3e7-ce11-4fc8-80e4-ddf62aa76d43",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "palette": 0,
+                  "flipX": true,
+                  "flipY": true,
+                  "objPalette": "OBP0",
+                  "paletteIndex": 0,
+                  "priority": false
+                }
+              ]
+            },
+            {
+              "id": "a233d18f-f94b-4d6a-bc98-ac630d105f0e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3388ee92-0a1d-4d31-8e94-d1b1cd20c11b",
+          "frames": [
+            {
+              "id": "c8f00cc8-eac4-4d89-ac3c-2390a1066c80",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "322408e4-730c-4b65-9cbf-997aa8806ce3",
+          "frames": [
+            {
+              "id": "b6e726ae-a2d9-4c4c-bed2-34fb960fc69e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "635dd2fb-678e-4094-a988-5e0f1d2831cf",
+          "frames": [
+            {
+              "id": "5d542e7e-c41e-4665-9535-81e8d1795037",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "abfd478a-85e2-4501-905b-3519f8ae309c",
+          "frames": [
+            {
+              "id": "d4d00dac-8cd2-46fb-b630-a6037f935fc6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b37f7c7f-3cf5-451d-8352-b9185c952883",
+          "frames": [
+            {
+              "id": "27845c93-bd37-4d00-87d9-02b955b3dcea",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9df022dc-1a3c-432d-a991-a4b0fdab527b",
+          "frames": [
+            {
+              "id": "34867cda-197e-4dff-aef1-577c5139ba13",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3c7f35ad-a1f5-4e36-8ec0-c08f5c2bc3db",
+          "frames": [
+            {
+              "id": "f40f537b-0f73-450d-bc48-745e9c10b695",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 2,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15
+}

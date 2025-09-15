@@ -1,0 +1,8 @@
+{
+  "_resourceType": "sound",
+  "id": "bd1b9a12-949d-43c4-bbb5-24152ce4b99e",
+  "name": "shield-up.vgm",
+  "symbol": "sound_shield_up_vgm",
+  "filename": "shield-up.vgm",
+  "type": "vgm"
+}

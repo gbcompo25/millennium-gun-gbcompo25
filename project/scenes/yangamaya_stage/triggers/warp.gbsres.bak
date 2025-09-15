@@ -1,0 +1,46 @@
+{
+  "_resourceType": "trigger",
+  "id": "f4a28951-7b5c-445f-834d-f77aab3e9122",
+  "name": "Warp",
+  "prefabId": "",
+  "x": 0,
+  "y": 34,
+  "symbol": "trigger_11",
+  "prefabScriptOverrides": {},
+  "width": 20,
+  "height": 2,
+  "script": [
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "15",
+        "value": {
+          "type": "number",
+          "value": 2
+        },
+        "__collapse": true
+      },
+      "id": "d3955feb-c215-49ca-b59e-55ea68f1a7f9"
+    },
+    {
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "b0535be3-0ea9-411d-8cbb-5e64180979cd",
+        "x": {
+          "type": "number",
+          "value": 176
+        },
+        "y": {
+          "type": "number",
+          "value": 44
+        },
+        "direction": "left",
+        "fadeSpeed": "2",
+        "__collapse": false
+      },
+      "id": "4594d9dd-35b4-42c0-9304-b051a7df85c3"
+    }
+  ],
+  "leaveScript": [],
+  "_index": 0
+}

@@ -1,0 +1,37 @@
+{
+  "_resourceType": "actor",
+  "id": "949c7049-2221-43b3-bcc1-9e286b3ee885",
+  "name": "Press Start",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "c7df3d89-669b-4e54-bdfc-3c50f65df7a6",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 1,
+  "paletteId": "",
+  "isPinned": true,
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_6",
+  "script": [],
+  "startScript": [
+    {
+      "command": "EVENT_ACTOR_SET_STATE",
+      "args": {
+        "actorId": "$self$",
+        "spriteStateId": "Press Start",
+        "loopAnim": true
+      },
+      "id": "8f4e096d-c9a4-4131-9ca2-d072f5ffe219"
+    }
+  ],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 9,
+  "y": 9,
+  "_index": 2
+}

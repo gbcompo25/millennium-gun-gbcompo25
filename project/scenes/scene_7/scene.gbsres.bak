@@ -1,0 +1,22 @@
+{
+  "_resourceType": "scene",
+  "id": "a18ca95c-1107-4c09-890f-4a21fbe2d553",
+  "_index": 6,
+  "name": "Scene 7",
+  "backgroundId": "6ddd0098-94f5-4751-857d-2f88d4d761ac",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "LOGO",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_7",
+  "x": 224,
+  "y": 224,
+  "script": [],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

@@ -1,0 +1,8 @@
+{
+  "_resourceType": "sound",
+  "id": "7e49709f-3308-4707-b491-40ae81df335b",
+  "name": "select-no.vgm",
+  "symbol": "sound_select_no_vgm",
+  "filename": "select-no.vgm",
+  "type": "vgm"
+}

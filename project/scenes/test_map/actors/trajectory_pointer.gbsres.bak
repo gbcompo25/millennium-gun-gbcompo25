@@ -1,0 +1,50 @@
+{
+  "_resourceType": "actor",
+  "id": "657dfa9a-495b-49e0-9d28-10f63533f80b",
+  "name": "Trajectory Pointer",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "bf2a14e0-1cb0-4bc7-9553-9fbc6b31eaf4",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 255,
+  "paletteId": "",
+  "isPinned": true,
+  "persistent": true,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_0",
+  "script": [],
+  "startScript": [],
+  "updateScript": [
+    {
+      "command": "EVENT_ACTOR_SET_FRAME",
+      "args": {
+        "actorId": "$self$",
+        "frame": {
+          "type": "variable",
+          "value": "6"
+        },
+        "__collapse": true
+      },
+      "id": "c93654c4-e9a8-4220-89e4-58b974f9a05d"
+    },
+    {
+      "command": "EVENT_WAIT",
+      "args": {
+        "time": 0.5,
+        "frames": 2,
+        "units": "frames",
+        "__collapse": true
+      },
+      "id": "9e35937e-02fb-4a02-b103-5bbfc41deae6"
+    }
+  ],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 1,
+  "y": 2,
+  "_index": 0
+}

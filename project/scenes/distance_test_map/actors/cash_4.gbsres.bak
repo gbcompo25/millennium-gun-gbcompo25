@@ -1,0 +1,120 @@
+{
+  "_resourceType": "actor",
+  "id": "951c62a4-4266-4c73-bb12-d005fb23c6fb",
+  "name": "Cash 4",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "3077b482-4b18-4165-9d87-431acb370fbe",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": true,
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_0",
+  "script": [],
+  "startScript": [
+    {
+      "command": "EVENT_ACTOR_SET_STATE",
+      "args": {
+        "actorId": "$self$",
+        "spriteStateId": "Fake Cash",
+        "loopAnim": false,
+        "__collapse": true
+      },
+      "id": "02160870-89f7-4bca-b86c-7f07c134cfa6"
+    },
+    {
+      "command": "EVENT_ACTOR_STOP_UPDATE",
+      "args": {
+        "actorId": "$self$",
+        "__collapse": true
+      },
+      "id": "f3a9d046-a692-433b-aec0-9e0af6b2f9fb"
+    }
+  ],
+  "updateScript": [
+    {
+      "command": "EVENT_IF_INPUT",
+      "args": {
+        "input": [
+          "a",
+          "right",
+          "left"
+        ],
+        "__collapseElse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_IF_INPUT",
+            "args": {
+              "input": [
+                "a"
+              ],
+              "__collapseElse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_SOUND_PLAY_EFFECT",
+                  "args": {
+                    "type": "beep",
+                    "priority": "medium",
+                    "pitch": 6,
+                    "frequency": 200,
+                    "duration": 0.02,
+                    "wait": false,
+                    "effect": 0
+                  },
+                  "id": "70c3717c-e8d8-4ff1-ab67-bc392f309670"
+                }
+              ],
+              "false": [
+                {
+                  "command": "EVENT_SOUND_PLAY_EFFECT",
+                  "args": {
+                    "type": "beep",
+                    "priority": "medium",
+                    "pitch": 5,
+                    "frequency": 200,
+                    "duration": 0.02,
+                    "wait": false,
+                    "effect": 0
+                  },
+                  "id": "a9190dce-a648-4ae9-a1ee-ae0155550516"
+                }
+              ]
+            },
+            "id": "ea154694-359e-4c44-b8a0-7900ec01cbe0"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_SOUND_PLAY_EFFECT",
+            "args": {
+              "type": "beep",
+              "priority": "medium",
+              "pitch": 4,
+              "frequency": 200,
+              "duration": 0.02,
+              "wait": false,
+              "effect": 0
+            },
+            "id": "5f415b4a-c8b1-4272-82e0-382e140fcf46"
+          }
+        ]
+      },
+      "id": "1595c758-57f4-4869-9dc0-45549de85c6e"
+    }
+  ],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 6,
+  "y": 17,
+  "_index": 0
+}

@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "565f0555-1e29-4136-add8-c96a25f52efd",
+  "name": "ganood",
+  "symbol": "bg_ganood",
+  "width": 120,
+  "height": 126,
+  "imageWidth": 960,
+  "imageHeight": 1008,
+  "filename": "ganood.png",
+  "tileColors": "",
+  "autoColor": false
+}

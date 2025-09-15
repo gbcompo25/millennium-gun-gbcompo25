@@ -1,0 +1,29 @@
+{
+  "_resourceType": "trigger",
+  "id": "088735a7-f5a7-4caa-9a2e-fc20b9ab2817",
+  "name": "",
+  "prefabId": "",
+  "x": 6,
+  "y": 5,
+  "symbol": "trigger_0",
+  "prefabScriptOverrides": {},
+  "width": 4,
+  "height": 4,
+  "script": [
+    {
+      "command": "EVENT_SOUND_PLAY_EFFECT",
+      "args": {
+        "type": "tone",
+        "priority": "medium",
+        "pitch": 4,
+        "frequency": 660,
+        "duration": 0.1,
+        "wait": false,
+        "effect": 0
+      },
+      "id": "e70efe68-ed4f-4240-a76b-705f1122a4d5"
+    }
+  ],
+  "leaveScript": [],
+  "_index": 0
+}

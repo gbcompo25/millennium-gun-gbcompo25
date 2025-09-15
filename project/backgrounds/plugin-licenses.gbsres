@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "2f68e472-83ea-4b8a-a634-6fdb0d17335a",
+  "name": "plugin-licenses",
+  "symbol": "bg_plugin_licenses",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "filename": "plugin-licenses.png",
+  "tileColors": "",
+  "autoColor": false
+}

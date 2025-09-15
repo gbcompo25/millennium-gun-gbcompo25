@@ -1,0 +1,85 @@
+{
+  "_resourceType": "scene",
+  "id": "69ea6bd5-3ea3-43c1-9c84-ed138cb8d4db",
+  "_index": 11,
+  "name": "The End Credits",
+  "backgroundId": "b2817202-9ca8-4d2d-b273-dc764f00c642",
+  "tilesetId": "",
+  "width": 200,
+  "height": 18,
+  "type": "PLATFORM",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "00e10+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_12",
+  "x": 64,
+  "y": 208,
+  "script": [
+    {
+      "command": "EVENT_COMMENT",
+      "args": {
+        "text": "No, the Credits aren't glitched.\n\nBy switching the colors of \nthe first sprite palette (OBP0),\nit's possible to cram two, one bit strings\ninto the space that ten sprites occupy.\n\nFlint's script shows how this works.",
+        "__collapse": false
+      },
+      "id": "2425943c-f2b4-4e23-a6c2-699daba96c10"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "12",
+        "value": {
+          "type": "number",
+          "value": 1
+        },
+        "__collapse": true
+      },
+      "id": "beabe317-7cce-4609-8106-ffb8bd690cb7"
+    },
+    {
+      "command": "EVENT_GBVM_SCRIPT",
+      "args": {
+        "script": "VM_LOAD_PALETTE 1, ^/(.PALETTE_COMMIT | .PALETTE_SPRITE)/\n.DMG_PAL 0, 3, 0, 0",
+        "__collapse": true,
+        "__label": "Credits Color Swap 1"
+      },
+      "id": "191f2114-bedb-4f02-99ad-2a22d6c594f7"
+    },
+    {
+      "command": "EVENT_ACTOR_DEACTIVATE",
+      "args": {
+        "actorId": "$self$",
+        "__collapse": true,
+        "__comment": false
+      },
+      "id": "62e92df5-f486-4df3-843b-2d7071a522c6"
+    },
+    {
+      "command": "EVENT_MUSIC_PLAY",
+      "args": {
+        "musicId": "81371b4f-d29f-4e7f-9d16-32ae87c1a987",
+        "__collapse": true
+      },
+      "id": "446a9afd-57ed-4618-8415-9732adbb97a5"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "parallax": [
+    {
+      "height": 6,
+      "speed": 128
+    },
+    {
+      "height": 7,
+      "speed": 1
+    },
+    {
+      "height": 0,
+      "speed": 0
+    }
+  ],
+  "autoFadeEventCollapse": true,
+  "playerSpriteSheetId": "daf95270-e30d-423b-9ee7-990ae29f57f6"
+}

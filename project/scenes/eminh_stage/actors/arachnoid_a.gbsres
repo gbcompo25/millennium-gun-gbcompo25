@@ -1,0 +1,76 @@
+{
+  "_resourceType": "actor",
+  "id": "6ad32d91-f8bb-4aa2-960a-00ecb0d852a1",
+  "name": "Arachnoid A",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "33e161c9-6ffc-4188-8003-f405fdb540fd",
+  "prefabId": "f44150a9-cd67-4ecf-8b2d-afc86eb537f1",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "2",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_62",
+  "script": [],
+  "startScript": [],
+  "updateScript": [
+    {
+      "command": "EVENT_IF_ACTOR_DISTANCE_FROM_ACTOR",
+      "args": {
+        "actorId": "player",
+        "operator": "<",
+        "distance": {
+          "type": "number",
+          "value": 4
+        },
+        "otherActorId": "$self$",
+        "__collapseElse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_MOVE_TO",
+            "args": {
+              "actorId": "$self$",
+              "x": {
+                "type": "property",
+                "target": "player",
+                "property": "xpos"
+              },
+              "y": {
+                "type": "property",
+                "target": "player",
+                "property": "ypos"
+              },
+              "moveType": "diagonal",
+              "useCollisions": true,
+              "__collapse": true
+            },
+            "id": "4c39cfe4-6f35-4eaa-8a25-8660bd41aeaa"
+          }
+        ],
+        "false": []
+      },
+      "id": "a442e36e-994f-4ea5-84e5-8b90892ac593"
+    },
+    {
+      "command": "EVENT_WAIT",
+      "args": {
+        "time": 30,
+        "frames": 30,
+        "__collapse": true
+      },
+      "id": "4b33032b-66b4-49f9-b79a-38dec4e5d099"
+    }
+  ],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 34,
+  "y": 102,
+  "_index": 17
+}

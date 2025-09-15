@@ -1,0 +1,104 @@
+{
+  "_resourceType": "actor",
+  "id": "a52dd514-9f28-40cb-9308-603817abea8a",
+  "name": "Gate Switch",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "7066c086-5884-4d55-9994-0711261aaf8c",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 255,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "1",
+  "prefabScriptOverrides": {},
+  "symbol": "actor_55",
+  "script": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "not",
+          "value": {
+            "type": "variable",
+            "value": "29"
+          }
+        },
+        "__collapseElse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "29",
+              "value": {
+                "type": "true"
+              },
+              "__collapse": true
+            },
+            "id": "74acf87c-1927-4a97-b057-9c00becb34cc"
+          },
+          {
+            "command": "EVENT_SOUND_PLAY_EFFECT",
+            "args": {
+              "type": "6c62ccac-4051-4989-bab6-def8960521d4",
+              "priority": "high",
+              "pitch": 4,
+              "frequency": 200,
+              "duration": 0.5,
+              "wait": true,
+              "effect": 0,
+              "__collapse": true
+            },
+            "id": "dedeb657-e7a2-4ce8-92ca-7b0d9cba032b"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_FRAME",
+            "args": {
+              "actorId": "$self$",
+              "frame": {
+                "type": "variable",
+                "value": "29"
+              },
+              "__collapse": true
+            },
+            "id": "ed9b5468-8bbc-46d7-894a-c91a3a055cab"
+          },
+          {
+            "command": "EVENT_ACTOR_DEACTIVATE",
+            "args": {
+              "actorId": "61f49abf-14c2-447e-b0e1-19c7dd018365",
+              "__collapse": true
+            },
+            "id": "b3076e06-4b90-479e-a2c9-10a8d124ec03"
+          }
+        ],
+        "false": []
+      },
+      "id": "dee8798d-540e-4a85-aa4d-ae47724e4177"
+    }
+  ],
+  "startScript": [
+    {
+      "command": "EVENT_ACTOR_SET_FRAME",
+      "args": {
+        "actorId": "$self$",
+        "frame": {
+          "type": "variable",
+          "value": "29"
+        }
+      },
+      "id": "7e6a15bf-7c27-437e-badd-fbad5025fd77"
+    }
+  ],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "x": 128,
+  "y": 59,
+  "_index": 9
+}
